@@ -48,5 +48,7 @@ http://sonexial.com/* https://sonexial.com/:splat 301!
 # Dual-mode SMB & Author Scanner clean URLs
 /scan /scan/index.html 200
 /scan/ /scan/index.html 200
+/research /research/index.html 200
+/research/ /research/index.html 200
 /audit /scan/ 301!
 /audit/ /scan/ 301!

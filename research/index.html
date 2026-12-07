@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wave 1 of the West Michigan AI Search Readiness Index: an anonymized technical study of 112 regional business and professional practice websites by Sonexial.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://sonexial.com/research/">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://sonexial.com/research/">
+    <meta property="og:title" content="West Michigan AI Search Readiness Index (Wave 1) | Sonexial Research">
+    <meta property="og:description" content="0 of 112 West Michigan business websites earned an A on AI search readiness. See the full category breakdown, common technical gaps, and how to check your own site.">
+    <meta property="og:image" content="https://sonexial.com/Images/og-image.jpg">
+
+    <title>West Michigan AI Search Readiness Index (Wave 1) | Sonexial</title>
+    <link rel="icon" href="/Images/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/styles.css">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PNZ96JWY7X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-PNZ96JWY7X');
+    </script>
+    <script async src="https://plausible.io/js/pa-mlnDXnyJw4f4-_94WfHEk.js"></script>
+    <script>
+      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=window.plausible.init||function(i){plausible.o=i||{}};
+      plausible.init()
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "West Michigan AI Search Readiness Index — Wave 1 (December 2026)",
+      "description": "An anonymized technical study of 112 West Michigan business and professional practice websites measuring publicly observable Generative Engine Optimization (GEO) signals.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {
+        "@type": "Person",
+        "name": "Brian L. Plescher",
+        "url": "https://brianplescher.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sonexial",
+        "url": "https://sonexial.com",
+        "hasMap": "https://www.google.com/maps?cid=7013218938544860231"
+      },
+      "mainEntityOfPage": "https://sonexial.com/research/"
+    }
+    </script>
+
+    <style>
+      .research-wrap { padding-top: 8rem; padding-bottom: 6rem; }
+      .research-meta { font-family: 'IBM Plex Mono', monospace; font-size: 0.85rem; color: #94a3b8; margin-top: 1rem; }
+      .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.25rem; margin: 2.5rem 0; }
+      .kpi-card { background: rgba(18, 20, 26, 0.9); border: 1px solid rgba(0, 240, 255, 0.18); border-radius: 10px; padding: 1.5rem; }
+      .kpi-num { font-family: 'IBM Plex Mono', monospace; font-size: 2.1rem; font-weight: 700; color: #00f0ff; line-height: 1.1; }
+      .kpi-label { font-size: 0.92rem; color: #cbd5e1; margin-top: 0.5rem; }
+      .chart-card { background: rgba(18, 20, 26, 0.9); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 2rem; margin: 2rem 0; }
+      .bar-row { margin-bottom: 1.15rem; }
+      .bar-row:last-child { margin-bottom: 0; }
+      .bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: 0.95rem; margin-bottom: 0.4rem; }
+      .bar-val { font-family: 'IBM Plex Mono', monospace; color: #00f0ff; font-weight: 600; white-space: nowrap; }
+      .bar-track { height: 12px; background: rgba(255, 255, 255, 0.07); border-radius: 999px; overflow: hidden; }
+      .bar-fill { height: 100%; background: linear-gradient(90deg, #00c8ff, #00f0ff); border-radius: 999px; }
+      .bar-fill-warn { height: 100%; background: linear-gradient(90deg, #f59e0b, #ef4444); border-radius: 999px; }
+      .data-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.95rem; }
+      .data-table th, .data-table td { text-align: left; padding: 0.85rem 1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+      .data-table th { font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: #94a3b8; }
+      .cta-panel { margin-top: 3rem; padding: 2.25rem; border: 1px solid rgba(0, 240, 255, 0.3); border-radius: 12px; background: rgba(0, 240, 255, 0.05); }
+      .research-section h2 { margin-top: 3rem; margin-bottom: 1rem; }
+      .research-section p, .research-section li { color: #cbd5e1; line-height: 1.7; }
+    </style>
+</head>
+<body>
+
+<header id="site-header">
+    <div class="header-inner">
+        <a href="/" class="logo-link home-logo-link">
+            <img src="/Images/sonexial_logo.png" alt="Sonexial" class="home-logo">
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="/scan/">Free Scan</a>
+            <a href="/research/">Research</a>
+            <a href="/kits">Pricing</a>
+            <a href="/about">About</a>
+            <a href="/#contact">Contact</a>
+        </nav>
+        <a href="/scan/" class="nav-cta">Run Free Scan</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main id="main-content">
+    <section class="research-wrap research-section">
+        <div class="container" style="max-width: 920px;">
+            <div class="section-label">SONEXIAL RESEARCH · WEST MICHIGAN</div>
+            <h1>West Michigan AI Search Readiness Index — Wave 1</h1>
+            <p class="section-sub" style="margin-top: 1rem;">
+                An anonymized technical benchmark of <strong>112 West Michigan business and professional practice websites</strong> measuring the publicly observable Generative Engine Optimization (GEO) signals read by ChatGPT Search, Perplexity, Claude, and Google AI Overviews.
+            </p>
+            <p class="research-meta">Published: December 2026 · Dataset: N = 112 West Michigan Domains · Location: Grand Haven, MI</p>
+
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-num">0 / 112</div>
+                    <div class="kpi-label">Sites earning an “A” readiness grade (0.0%)</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-num">64.3 / 100</div>
+                    <div class="kpi-label">Regional average score (Median: 70 · Range: 15–82)</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-num">30.4%</div>
+                    <div class="kpi-label">Publish zero JSON-LD structured business data</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-num">59.8%</div>
+                    <div class="kpi-label">Have zero <code>sameAs</code> entity verification links</div>
+                </div>
+            </div>
+
+            <h2>Executive Summary</h2>
+            <p>
+                When West Michigan buyers ask AI search systems who to hire—a family law firm in Grand Rapids, a CPA in Holland, a commercial contractor in Muskegon, or a med spa along the lakeshore—those models do not judge visual design. They parse publicly observable, machine-readable verification signals: structured JSON-LD schema, entity <code>sameAs</code> links, heading hierarchy, canonical URLs, and crawler directives.
+            </p>
+            <p>
+                Across 112 regional websites scanned in Wave 1, <strong>not a single site scored an A</strong>. Fifty-seven sites earned a Grade B (50.9%), 39 earned a Grade C (34.8%), and 16 earned a Grade D (14.3%). In nearly every case, established local businesses with decades of community reputation are losing machine visibility to simple, fixable technical omissions.
+            </p>
+
+            <h2>Average Readiness Score by Industry Cluster</h2>
+            <div class="chart-card" aria-label="Average AI search readiness score by industry cluster">
+                <div class="bar-row">
+                    <div class="bar-head"><span><strong>Healthcare, Dental &amp; MedSpa</strong> (n = 15)</span><span class="bar-val">71.3 / 100</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 71.3%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span><strong>CPA, Wealth &amp; Financial Services</strong> (n = 23)</span><span class="bar-val">66.7 / 100</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 66.7%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span><strong>Architecture, Engineering &amp; Construction</strong> (n = 31)</span><span class="bar-val">64.9 / 100</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 64.9%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span><strong>Agencies &amp; Tech</strong> (n = 7, reference)</span><span class="bar-val">64.4 / 100</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 64.4%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span><strong>Legal Practices</strong> (n = 35)</span><span class="bar-val">60.0 / 100</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 60.0%;"></div></div>
+                </div>
+            </div>
+
+            <div style="overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Industry Cluster</th>
+                            <th>Sites (n)</th>
+                            <th>Mean (/100)</th>
+                            <th>Median (/100)</th>
+                            <th>Min–Max</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Legal Practices</td><td>35</td><td>60.0</td><td>60.0</td><td>15–82</td></tr>
+                        <tr><td>Architecture, Engineering &amp; Construction (AEC)</td><td>31</td><td>64.9</td><td>72.0</td><td>20–82</td></tr>
+                        <tr><td>CPA, Wealth &amp; Financial Services</td><td>23</td><td>66.7</td><td>70.0</td><td>45–82</td></tr>
+                        <tr><td>Healthcare, Dental &amp; MedSpa</td><td>15</td><td>71.3</td><td>75.0</td><td>50–82</td></tr>
+                        <tr><td>Agencies &amp; Tech (reference)</td><td>7</td><td>64.4</td><td>70.0</td><td>40–72</td></tr>
+                        <tr><td><strong>All West Michigan Sites (Wave 1)</strong></td><td><strong>112</strong></td><td><strong>64.3</strong></td><td><strong>70.0</strong></td><td><strong>15–82</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="font-size: 0.85rem; color: #94a3b8;">Note: One additional local business outside the five clusters scored 30/100 and is included in the overall N = 112 regional total.</p>
+
+            <h2>Most Common Technical Gaps Across All 112 Sites</h2>
+            <div class="chart-card" aria-label="Percentage of West Michigan websites missing key technical AI search signals">
+                <div class="bar-row">
+                    <div class="bar-head"><span>Missing <code>FAQPage</code> JSON-LD schema</span><span class="bar-val">100.0% (112/112)</span></div>
+                    <div class="bar-track"><div class="bar-fill-warn" style="width: 100%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span>Missing <code>llms.txt</code> machine-readable index</span><span class="bar-val">100.0% (112/112)</span></div>
+                    <div class="bar-track"><div class="bar-fill-warn" style="width: 100%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span>Zero <code>sameAs</code> entity links (GBP, LinkedIn, directories)</span><span class="bar-val">59.8% (67/112)</span></div>
+                    <div class="bar-track"><div class="bar-fill-warn" style="width: 59.8%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span>Broken H1 hierarchy (0 H1s or multiple competing H1s)</span><span class="bar-val">58.0% (65/112)</span></div>
+                    <div class="bar-track"><div class="bar-fill-warn" style="width: 58.0%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span>Zero JSON-LD structured data blocks</span><span class="bar-val">30.4% (34/112)</span></div>
+                    <div class="bar-track"><div class="bar-fill-warn" style="width: 30.4%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span>Missing explicit AI crawler rules in <code>robots.txt</code></span><span class="bar-val">22.3% (25/112)</span></div>
+                    <div class="bar-track"><div class="bar-fill-warn" style="width: 22.3%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-head"><span>Missing or invalid canonical URL tag</span><span class="bar-val">17.9% (20/112)</span></div>
+                    <div class="bar-track"><div class="bar-fill-warn" style="width: 17.9%;"></div></div>
+                </div>
+            </div>
+
+            <h2>Methodology &amp; Limitations</h2>
+            <ul>
+                <li><strong>Sample selection:</strong> 112 publicly accessible websites of West Michigan businesses and professional practices (Grand Rapids, Holland, Muskegon, Grand Haven, Zeeland, Ada, Grandville, Kalamazoo, and surrounding communities), compiled from public business directories and chamber listings between November and December 2026.</li>
+                <li><strong>Anonymization:</strong> No individual business names or site-specific scores are published without written permission.</li>
+                <li><strong>Measurement:</strong> Each homepage was evaluated using the automated Sonexial GEO Scanner (<a href="/scan/" style="color: var(--accent);">sonexial.com/scan</a>), checking JSON-LD entity and service schema, <code>FAQPage</code> markup, <code>sameAs</code> links, H1/H2 structure, canonical validity, <code>robots.txt</code> crawler directives, and <code>llms.txt</code>.</li>
+                <li><strong>Limitations:</strong> A higher technical readiness score does <em>not</em> guarantee citation, ranking, or placement inside ChatGPT, Perplexity, Claude, or Google AI Overviews. AI systems weigh external reputation, reviews, press, and query intent alongside site structure. Technical readiness removes preventable machine-readability barriers.</li>
+            </ul>
+
+            <div class="cta-panel">
+                <div class="section-label" style="margin-bottom: 0.5rem;">HOW TO CHECK YOUR OWN SITE</div>
+                <h2 style="margin-top: 0;">Run the exact same 15-second check on your domain</h2>
+                <p style="margin-bottom: 1.5rem;">
+                    Free · No credit card · No sales call. Enter your domain (e.g., <code>yoursite.com</code>) to see your score out of 100 and the specific technical gaps AI search crawlers currently encounter.
+                </p>
+                <a href="/scan/" class="btn-primary">Run Free AI Search Scan →</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="/Images/sonexial_logo.png" alt="Sonexial" style="height: 80px; width: auto; margin-bottom: 0.5rem; display:block;">
+                <div class="footer-sub">Founded by <a href="https://brianplescher.com">Brian L. Plescher</a> · Grand Haven, MI · (616) 502-5320</div>
+            </div>
+            <div class="footer-badges">
+                <span class="badge">✓ Zero-Call Diagnostics</span>
+                <span class="badge">✓ 72-Hr DFY Fix Sprints</span>
+                <span class="badge">✓ $297 Credit Toward Qualifying Upgrade Within 14 Days</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Sonexial. All rights reserved.</p>
+            <nav aria-label="Footer navigation">
+                <a href="/scan/">Free Scan</a>
+                <a href="/research/">Research</a>
+                <a href="/kits">Pricing</a>
+                <a href="https://www.google.com/maps?cid=7013218938544860231" target="_blank" rel="noopener noreferrer">Google Business Profile</a>
+                <a href="https://www.linkedin.com/in/brianplescher" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.facebook.com/profile.php?id=100064212331497" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top">↑</button>
+<script src="/script.js" defer></script>
+</body>
+</html>
