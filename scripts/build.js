@@ -11,7 +11,7 @@ const rootFiles = fs.readdirSync(root).filter(file => {
     const ext = path.extname(file);
     return file === '_redirects' || ['.html', '.txt', '.xml'].includes(ext);
 });
-const scriptFiles = ['calculator.js'];
+const scriptFiles = [];
 
 const HEADER_LOGO_LOCKUP_CSS = `
 /* Fine micro-dot grid in #site-header so the prominent tagline is razor sharp */

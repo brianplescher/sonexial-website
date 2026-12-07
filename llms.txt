@@ -13,7 +13,7 @@ This llms.txt overview is optional and designed for humans and automated retriev
 - [Pricing & Packages](https://sonexial.com/kits) - Self-serve GEO + On-Page SEO diagnostics, 72-hour implementation sprints, and full custom website builds for SMBs and authors.
 - [Examples](https://sonexial.com/examples) - Example platform architectures and semantic structures.
 - [Amazon Visibility Kit](https://sonexial.com/amazon-visibility-kit) - Dedicated indie-author kit covering BISAC category strategy, Amazon keyword phrases, and a KDP-ready book description ($99).
-- [Amazon Book Ad Profit Calculator](https://sonexial.com/calculator) - Free calculator for estimating book ad profitability after royalties and ad costs.
+- [West Michigan AI Search Readiness Index](https://sonexial.com/research/) - Anonymized Wave 1 technical study of 112 West Michigan business and professional practice websites.
 - [About](https://sonexial.com/about) - Background on Sonexial and founder Brian Plescher.
 - [Privacy](https://sonexial.com/privacy) - Privacy Policy.
 - [Terms](https://sonexial.com/terms) - Terms of Service.

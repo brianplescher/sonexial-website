@@ -10,7 +10,8 @@ http://sonexial.com/* https://sonexial.com/:splat 301!
 
 # Pretty URL rewrites
 /about /about.html 200
-/calculator /calculator.html 200
+/calculator /scan/ 301!
+/calculator.html /scan/ 301!
 /examples /examples.html 200
 /privacy /privacy.html 200
 /terms /terms.html 200
