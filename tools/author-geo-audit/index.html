@@ -113,7 +113,7 @@
                                 Enter Your Website
                             </label>
                             <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                                <input type="url" id="scan-url" name="scan_url" placeholder="https://yoursite.com" required
+                                <input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" id="scan-url" name="scan_url" placeholder="yoursite.com" required
                                     style="flex: 1 1 300px; padding: 0.85rem 1.2rem; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 1rem; font-family: 'DM Sans', sans-serif;">
                                 <button type="submit" id="scan-submit-btn" class="btn-primary" style="padding: 0.85rem 2rem; cursor: pointer; white-space: nowrap;">
                                     Scan AI Visibility →
@@ -420,6 +420,13 @@
             }
         }
 
+        function normalizeScanUrl(raw) {
+            const trimmed = (raw || '').trim();
+            if (!trimmed) return '';
+            if (/^https?:\/\//i.test(trimmed)) return trimmed;
+            return `https://${trimmed}`;
+        }
+
         async function handleScanSubmit(e) {
             if (e) e.preventDefault();
             const urlInput = document.getElementById('scan-url');
@@ -429,8 +436,9 @@
             const errorBox = document.getElementById('scan-error');
             const resultsBox = document.getElementById('scan-results');
 
-            const url = urlInput.value.trim();
+            const url = normalizeScanUrl(urlInput.value);
             if (!url) return;
+            urlInput.value = url;
 
             errorBox.style.display = 'none';
             resultsBox.style.display = 'none';
@@ -838,7 +846,7 @@
             if (prefillUrl) {
                 const urlInput = document.getElementById('scan-url');
                 if (urlInput) {
-                    urlInput.value = prefillUrl;
+                    urlInput.value = normalizeScanUrl(prefillUrl);
                     handleScanSubmit();
                 }
             }

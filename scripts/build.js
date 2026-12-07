@@ -155,6 +155,10 @@ for (const dir of assetDirs) {
     copyPath(path.join(root, dir), path.join(dist, dir));
 }
 
+// Output /scan/index.html as a first-class directory so query params (?url=...&teardown=1) survive Netlify pretty_urls normalization
+fs.mkdirSync(path.join(dist, 'scan'), { recursive: true });
+copyPath(path.join(root, 'tools', 'author-geo-audit', 'index.html'), path.join(dist, 'scan', 'index.html'));
+
 fs.mkdirSync(path.join(dist, 'scripts'), { recursive: true });
 for (const file of scriptFiles) {
     copyPath(path.join(root, 'scripts', file), path.join(dist, 'scripts', file));
