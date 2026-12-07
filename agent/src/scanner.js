@@ -425,11 +425,15 @@ function analyzeHtml(htmlText, pageUrl) {
 
     // 3. Check actual URL hostnames for external entity profiles & listings.
     const links = new Set();
+    const fullUrls = [];
     $('a[href]').each((_, el) => {
         try {
             const href = $(el).attr('href');
             const url = new URL(href, pageUrl || 'https://example.invalid/');
-            if (['http:', 'https:'].includes(url.protocol)) links.add(url.hostname.toLowerCase());
+            if (['http:', 'https:'].includes(url.protocol)) {
+                links.add(url.hostname.toLowerCase());
+                fullUrls.push(url.href.toLowerCase());
+            }
         } catch {
             // Ignore malformed and non-HTTP links.
         }
@@ -444,20 +448,24 @@ function analyzeHtml(htmlText, pageUrl) {
     ];
     const businessProfileDomains = [
         'linkedin.com', 'yelp.com', 'bbb.org', 'trustpilot.com',
-        'clutch.co', 'g.page', 'facebook.com', 'instagram.com', 'youtube.com'
+        'clutch.co', 'g.page', 'maps.app.goo.gl', 'facebook.com', 'instagram.com', 'youtube.com'
     ];
     const hasAmazon = [...links].some(host =>
         host === 'amzn.to' || amazonDomains.some(domain => isHost(host, domain)));
     const hasGoodreads = [...links].some(h => isHost(h, 'goodreads.com'));
     const hasBookbub = [...links].some(h => isHost(h, 'bookbub.com'));
-    const hasBusinessProfiles = [...links].some(host =>
+    const hasGoogleMapsProfile = fullUrls.some(u =>
+        u.includes('google.com/maps') || u.includes('maps.google.com'));
+    const matchedProfileHosts = [...links].filter(host =>
         businessProfileDomains.some(domain => isHost(host, domain)));
+    const profileCount = matchedProfileHosts.length + (hasGoogleMapsProfile ? 1 : 0);
+    const hasBusinessProfiles = profileCount > 0 || (checks.sameas_count > 0);
 
     checks.entity_links = {
         amazon: hasAmazon,
         goodreads: hasGoodreads,
         bookbub: hasBookbub,
-        verified_profile_count: hasBusinessProfiles ? 1 : 0
+        verified_profile_count: Math.max(profileCount, checks.sameas_count || 0)
     };
     points.entity_links = (hasAmazon || hasGoodreads || hasBookbub || hasBusinessProfiles) ? SCORE_WEIGHTS.entity_links : 0;
     if (!points.entity_links) {
