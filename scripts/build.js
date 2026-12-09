@@ -40,21 +40,6 @@ body {
   text-decoration: none;
 }
 
-.home-logo-link::before {
-  content: "";
-  display: block;
-  width: 44px;
-  height: 44px;
-  background-image: url("/Images/logo_mark_2026.png");
-  background-repeat: no-repeat;
-  background-size: 104px 104px;
-  background-position: -9px -29px;
-  mix-blend-mode: screen;
-  margin-right: 4px;
-  opacity: 0.9;
-  flex-shrink: 0;
-}
-
 /* 3D Scroll-Morphing Signal & Constellation Stage */
 #sonexial-scroll-progress {
   position: fixed;

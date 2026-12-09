@@ -55,6 +55,7 @@ function assertValidPng(relative) {
 assertValidPng('Images/sonexial_logo.png');
 
 assert.ok(exists('constellations/index.html'), 'Constellations page is not in the production build');
+assert.ok(!exists('constellations.html'), 'Duplicate constellations.html causes a Netlify pretty_urls redirect loop with constellations/index.html');
 const artworkPath = 'Images/examples/Sonexial_Constellations_Optimized.webp';
 assert.ok(exists(artworkPath), 'Constellations artwork was not copied into the production build');
 const artwork = fs.readFileSync(path.join(dist, artworkPath));
