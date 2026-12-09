@@ -85,6 +85,10 @@ main, section, footer {
 .problem, .outcomes, .geo-proof, .products, .process, .testimonials, .methodology, .faq, .contact {
   background-color: rgba(8, 10, 14, 0.78);
 }
+
+.constellations-reading {
+  background-color: rgba(5, 7, 10, 0.86);
+}
 `;
 
 function removeDir(target) {

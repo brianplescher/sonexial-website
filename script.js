@@ -206,6 +206,12 @@ function initServiceSelection() {
     const select = document.getElementById('interest');
     if (!select) return;
 
+    const params = new URLSearchParams(window.location.search);
+    const preset = params.get('interest') || params.get('subject');
+    if (preset && select.querySelector(`option[value="${CSS.escape(preset)}"]`)) {
+        select.value = preset;
+    }
+
     document.querySelectorAll('[data-service]').forEach(cta => {
         cta.addEventListener('click', () => {
             const service = cta.getAttribute('data-service');
