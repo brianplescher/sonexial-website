@@ -28,7 +28,12 @@ const HEADER_LOGO_LOCKUP_CSS = `
 
 /* Light editorial page-level section polish */
 .constellations-hero {
-  background: var(--bg-hero);
+  background-color: var(--bg-hero);
+  background-image:
+    radial-gradient(ellipse 80% 70% at 85% 15%, rgba(255, 255, 255, 0.72) 0%, rgba(232, 244, 253, 0) 65%),
+    radial-gradient(circle, rgba(29, 78, 216, 0.09) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.035'/%3E%3C/svg%3E");
+  background-size: 100% 100%, 24px 24px, 240px 240px;
   border-bottom: 1px solid rgba(24, 28, 32, 0.07);
 }
 `;
