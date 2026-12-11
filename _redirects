@@ -16,7 +16,8 @@ http://sonexial.com/* https://sonexial.com/:splat 301!
 /privacy /privacy.html 200
 /terms /terms.html 200
 /refund-policy /refund-policy.html 200
-/amazon-visibility-kit /amazon-visibility-kit.html 200
+/amazon-visibility-kit /kits 301!
+/amazon-visibility-kit.html /kits 301!
 /kits /kits.html 200
 
 # Retired kits & legacy audit paths -> redirect cleanly to /scan/ so clients never see /tools/author-geo-audit/

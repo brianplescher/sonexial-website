@@ -1742,6 +1742,9 @@ CONTACT
 }
 
 .form-group select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235a6a78' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 1rem center;
@@ -2269,12 +2272,12 @@ CENTERED ARCHITECTURAL HERO & SCANNER BAR
 .hero-scan-input {
   flex: 1;
   min-width: 0;
-  padding: 0.72rem 0.95rem;
+  padding: 0.72rem 0.75rem;
   background: transparent;
   border: none;
   color: var(--text-0);
   font-family: var(--font-sans);
-  font-size: 0.96rem;
+  font-size: 0.94rem;
 }
 
 .hero-scan-input::placeholder {
@@ -2581,6 +2584,25 @@ EDITORIAL INSTITUTE HERO & STICKY-LEFT / SCROLLING-RIGHT SPLIT
   color: #ffffff !important;
 }
 
+/* Mobile-only CTA inside hamburger drawer */
+.nav-mobile-cta {
+  display: none;
+}
+
+.main-nav.open .nav-mobile-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.5rem;
+  padding: 0.7rem 1.2rem;
+  border: 1px solid var(--text-0);
+  border-radius: var(--radius);
+  background: var(--text-0);
+  color: #ffffff;
+  font-weight: 500;
+  text-align: center;
+}
+
 @media (max-width: 1024px) {
   .institute-hero-inner,
   .editorial-split {
@@ -2589,6 +2611,23 @@ EDITORIAL INSTITUTE HERO & STICKY-LEFT / SCROLLING-RIGHT SPLIT
 
   .editorial-rail {
     position: static;
+  }
+
+  .scroll-top {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-badges {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  .footer-badges .badge {
+    text-align: center;
   }
 }
 
