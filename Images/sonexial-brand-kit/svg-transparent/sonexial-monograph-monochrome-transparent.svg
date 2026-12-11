@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" width="600" height="176" role="img" aria-label="Sonexial — Engineered for Discovery">
+  <style>@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Newsreader:wght@500;600&display=swap');</style>
+  
+  <g transform="translate(24, 38) scale(0.96)">
+      <circle cx="50" cy="50" r="43" fill="none" stroke="#181c20" stroke-width="7.2"/>
+      <rect x="29.5" y="29.5" width="7.4" height="41" rx="3.7" fill="#181c20"/>
+      <rect x="43.5" y="36" width="7.4" height="28" rx="3.7" fill="#181c20"/>
+      <rect x="57.5" y="43" width="7.4" height="14" rx="3.7" fill="#181c20"/>
+    </g>
+  <line x1="142" y1="36" x2="142" y2="138" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="166" y="97" text-anchor="start" fill="#181c20" font-family="'Newsreader', Georgia, serif" font-weight="500" font-size="78" letter-spacing="-0.025em">Sonexial</text>
+  <text x="169" y="134" text-anchor="start" fill="#181c20" font-family="'IBM Plex Mono', monospace" font-weight="600" font-size="17.5" letter-spacing="0.14em">ENGINEERED FOR DISCOVERY</text>
+</svg>

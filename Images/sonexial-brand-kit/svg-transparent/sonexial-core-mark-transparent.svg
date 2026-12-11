@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Sonexial — Engineered for Discovery">
+  <style>@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Newsreader:wght@500;600&display=swap');</style>
+  
+  <g>
+      <circle cx="50" cy="50" r="43" fill="none" stroke="#181c20" stroke-width="7.2"/>
+      <rect x="29.5" y="29.5" width="7.4" height="41" rx="3.7" fill="#1d4ed8"/>
+      <rect x="43.5" y="36" width="7.4" height="28" rx="3.7" fill="#181c20"/>
+      <rect x="57.5" y="43" width="7.4" height="14" rx="3.7" fill="#1d4ed8"/>
+    </g>
+</svg>

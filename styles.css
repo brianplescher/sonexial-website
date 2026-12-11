@@ -1938,7 +1938,13 @@ img.logo-mark {
 
 .home-logo {
   display: block;
-  height: 44px;
+  height: 36px;
+  width: auto;
+}
+
+.footer-logo {
+  display: block;
+  height: 52px;
   width: auto;
 }
 
@@ -2047,7 +2053,7 @@ RESPONSIVE
   }
 
   .home-logo {
-    height: 62px;
+    height: 32px;
   }
 
   .main-nav,
