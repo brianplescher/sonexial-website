@@ -78,8 +78,14 @@
 <body>
     <header id="site-header">
         <div class="header-inner">
-            <a href="/" class="logo-link home-logo-link">
-                <img src="/Images/sonexial_logo.png" alt="Sonexial" class="home-logo" width="206" height="56">
+            <a href="/" class="logo-link home-logo-link" aria-label="Sonexial Home">
+                <svg class="brand-mark-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9.5" stroke="#181c20" stroke-width="1.6"/>
+                    <line x1="9.2" y1="8.5" x2="9.2" y2="15.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+                    <line x1="12.2" y1="6.8" x2="12.2" y2="17.2" stroke="#181c20" stroke-width="1.7" stroke-linecap="round"/>
+                    <line x1="15.2" y1="10" x2="15.2" y2="14" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+                <span class="brand-wordmark">Sonexial</span>
             </a>
             <nav class="main-nav" aria-label="Main navigation">
                 <a href="/scan/">Free Scan</a>
@@ -106,20 +112,20 @@
                 </p>
 
                 <!-- Scanner Form Card -->
-                <div class="calculator-card" style="margin-top: 2.5rem; background: var(--color-surface, #12141a); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 2rem;">
+                <div class="calculator-card" style="margin-top: 2.5rem; background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 2rem; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);">
                     <form id="geo-scanner-form" onsubmit="handleScanSubmit(event)">
                         <div style="display: flex; flex-direction: column; gap: 1rem;">
-                            <label for="scan-url" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9rem; color: var(--color-text-dim, #94a3b8); letter-spacing: 0.05em; text-transform: uppercase;">
+                            <label for="scan-url" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.82rem; color: var(--text-1); letter-spacing: 0.06em; text-transform: uppercase;">
                                 Enter Your Website
                             </label>
                             <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
                                 <input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" id="scan-url" name="scan_url" placeholder="yoursite.com" required
-                                    style="flex: 1 1 300px; padding: 0.85rem 1.2rem; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 1rem; font-family: 'DM Sans', sans-serif;">
+                                    style="flex: 1 1 300px; padding: 0.85rem 1.2rem; background: var(--bg-1); border: 1px solid #cbd5e1; border-radius: 4px; color: var(--text-0); font-size: 1rem; font-family: 'DM Sans', sans-serif;">
                                 <button type="submit" id="scan-submit-btn" class="btn-primary" style="padding: 0.85rem 2rem; cursor: pointer; white-space: nowrap;">
                                     Scan AI Visibility →
                                 </button>
                             </div>
-                            <span style="font-size: 0.8rem; color: var(--color-text-dim, #94a3b8);">
+                            <span style="font-size: 0.82rem; color: var(--text-2);">
                                 Checks JSON-LD entity &amp; service schema, H1/H2 hierarchy, canonical URLs, content depth, outbound entity links, XML sitemap, and search-crawler permissions.
                             </span>
                         </div>
@@ -127,135 +133,135 @@
 
                     <!-- Loading State -->
                     <div id="scan-loading" style="display: none; margin-top: 2rem; text-align: center; padding: 2rem 1rem;">
-                        <div class="scanner-spinner" style="width: 40px; height: 40px; border: 3px solid rgba(255,255,255,0.1); border-top-color: #00f0ff; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 1rem;"></div>
-                        <p style="font-family: 'IBM Plex Mono', monospace; font-size: 1rem; color: #00f0ff; margin-bottom: 0.5rem;">
+                        <div class="scanner-spinner" style="width: 40px; height: 40px; border: 3px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 1rem;"></div>
+                        <p style="font-family: 'IBM Plex Mono', monospace; font-size: 1rem; color: var(--accent); margin-bottom: 0.5rem;">
                             Scanning <span id="loading-target-url"></span>...
                         </p>
-                        <p style="font-size: 0.85rem; color: #94a3b8;">
+                        <p style="font-size: 0.85rem; color: var(--text-2);">
                             Checking JSON-LD schema markup, headings, canonicals, sitemap and published crawler directives...
                         </p>
                     </div>
 
                     <!-- Error Alert -->
-                    <div id="scan-error" style="display: none; margin-top: 1.5rem; padding: 1rem 1.25rem; background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 8px; color: #fca5a5; font-size: 0.9rem;">
+                    <div id="scan-error" style="display: none; margin-top: 1.5rem; padding: 1rem 1.25rem; background: #fef2f2; border: 1px solid #fecaca; border-radius: 6px; color: #b91c1c; font-size: 0.9rem;">
                     </div>
                 </div>
 
                 <!-- Results Container -->
                 <div id="scan-results" style="display: none; margin-top: 3rem;">
                     <!-- Score & Grade Card -->
-                    <div style="background: rgba(18, 20, 26, 0.95); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
-                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 1.5rem;">
+                    <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem;">
                             <div>
-                                <span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em;">Technical Readiness Score</span>
+                                <span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.05em;">Technical Readiness Score</span>
                                 <div style="display: flex; align-items: baseline; gap: 0.75rem; margin-top: 0.25rem;">
-                                    <span id="score-value" style="font-family: 'DM Sans', sans-serif; font-weight: 800; font-size: 3.5rem; line-height: 1; color: #fff;">--</span>
-                                    <span style="color: #64748b; font-size: 1.2rem;">/ 100</span>
+                                    <span id="score-value" style="font-family: var(--font-display); font-weight: 500; font-size: 3.5rem; line-height: 1; color: var(--text-0);">--</span>
+                                    <span style="color: var(--text-2); font-size: 1.2rem;">/ 100</span>
                                 </div>
                             </div>
                             <div style="text-align: right;">
-                                <span id="score-grade" style="display: inline-block; padding: 0.4rem 1rem; border-radius: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 0.9rem; font-weight: 600; background: rgba(0, 240, 255, 0.12); color: #00f0ff; border: 1px solid rgba(0, 240, 255, 0.35);">
+                                <span id="score-grade" style="display: inline-block; padding: 0.4rem 1rem; border-radius: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 0.9rem; font-weight: 600; background: var(--accent-dim); color: var(--accent); border: 1px solid var(--accent-border);">
                                     Grade
                                 </span>
-                                <div id="scan-time" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #64748b; margin-top: 0.5rem;">
+                                <div id="scan-time" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: var(--text-2); margin-top: 0.5rem;">
                                     0.00s
                                 </div>
                             </div>
                         </div>
 
-                        <p style="color: #94a3b8; font-size: 0.85rem; line-height: 1.6; margin: 1.25rem 0 0;">A heuristic based on observable page and crawler signals. This does not measure actual AI search results, ranking, citations or recommendation probability.</p>
+                        <p style="color: var(--text-2); font-size: 0.85rem; line-height: 1.6; margin: 1.25rem 0 0;">A heuristic based on observable page and crawler signals. This does not measure actual AI search results, ranking, citations or recommendation probability.</p>
 
                         <!-- No named or unsupported third-party comparisons are displayed. -->
-                        <div id="wm-benchmark-box" style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,0.08);">
-                            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: #00f0ff; text-transform: uppercase; letter-spacing: 0.05em;">Your site's technical-readiness score</span>
-                            <div style="height: 12px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; margin-top: 0.6rem;">
-                                <div id="wm-benchmark-bar" style="height: 100%; width: 0%; background: linear-gradient(90deg, #00f0ff, #38bdf8); border-radius: 999px; transition: width 0.6s ease;"></div>
+                        <div id="wm-benchmark-box" style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border);">
+                            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em;">Your site's technical-readiness score</span>
+                            <div style="height: 12px; background: var(--bg-2); border-radius: 999px; overflow: hidden; margin-top: 0.6rem;">
+                                <div id="wm-benchmark-bar" style="height: 100%; width: 0%; background: linear-gradient(90deg, #1d4ed8, #3b82f6); border-radius: 999px; transition: width 0.6s ease;"></div>
                             </div>
                         </div>
 
                         <!-- Live Google SERP + AI Citation Simulator -->
-                        <div id="serp-ai-simulator" style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,0.08); display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
-                            <div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 1.1rem;">
-                                <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #94a3b8; text-transform: uppercase; margin-bottom: 0.5rem;">
+                        <div id="serp-ai-simulator" style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+                            <div style="background: var(--bg-1); border: 1px solid var(--border); border-radius: 6px; padding: 1.1rem;">
+                                <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: var(--text-2); text-transform: uppercase; margin-bottom: 0.5rem;">
                                     Google SERP &amp; On-Page SEO Signals
                                 </div>
-                                <div id="sim-serp-url" style="font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.25rem; word-break: break-all;">https://yoursite.com</div>
-                                <div id="sim-serp-heading" style="font-size: 1rem; font-weight: 600; color: #60a5fa; margin-bottom: 0.4rem;">On-Page Heading &amp; Index Readiness</div>
-                                <div id="sim-serp-desc" style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5;">Checking H1 hierarchy, canonical tag, XML sitemap, and SERP snippet readiness...</div>
+                                <div id="sim-serp-url" style="font-size: 0.8rem; color: var(--text-2); margin-bottom: 0.25rem; word-break: break-all;">https://yoursite.com</div>
+                                <div id="sim-serp-heading" style="font-size: 1rem; font-weight: 600; color: var(--accent); margin-bottom: 0.4rem;">On-Page Heading &amp; Index Readiness</div>
+                                <div id="sim-serp-desc" style="font-size: 0.85rem; color: var(--text-1); line-height: 1.5;">Checking H1 hierarchy, canonical tag, XML sitemap, and SERP snippet readiness...</div>
                             </div>
-                            <div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(0,240,255,0.2); border-radius: 8px; padding: 1.1rem;">
-                                <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #00f0ff; text-transform: uppercase; margin-bottom: 0.5rem;">
+                            <div style="background: #f5f9ff; border: 1px solid var(--accent-border); border-radius: 6px; padding: 1.1rem;">
+                                <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: var(--accent); text-transform: uppercase; margin-bottom: 0.5rem;">
                                     AI Search Citation Snapshot (ChatGPT / Perplexity / Google AI)
                                 </div>
-                                <div id="sim-ai-status" style="font-size: 0.95rem; font-weight: 600; color: #fff; margin-bottom: 0.4rem;">Entity &amp; Schema Verification</div>
-                                <div id="sim-ai-desc" style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5;">Checking Organization/LocalBusiness JSON-LD, Service &amp; FAQPage schema, and AI search bot rules...</div>
+                                <div id="sim-ai-status" style="font-size: 0.95rem; font-weight: 600; color: var(--text-0); margin-bottom: 0.4rem;">Entity &amp; Schema Verification</div>
+                                <div id="sim-ai-desc" style="font-size: 0.85rem; color: var(--text-1); line-height: 1.5;">Checking Organization/LocalBusiness JSON-LD, Service &amp; FAQPage schema, and AI search bot rules...</div>
                             </div>
                         </div>
 
                         <!-- Top Critical Failures Banner -->
                         <div id="critical-failures-box" style="margin-top: 1.5rem; display: none;">
-                            <h3 style="font-size: 1rem; color: #f87171; font-family: 'IBM Plex Mono', monospace; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.75rem;">
+                            <h3 style="font-size: 1rem; color: #b91c1c; font-family: 'IBM Plex Mono', monospace; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.75rem;">
                                 ⚠️ Important technical access or structure issues:
                             </h3>
                             <ul id="critical-failures-list" style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem;">
                             </ul>
                         </div>
 
-                        <p id="locked-summary" style="display: none; margin-top: 1.5rem; margin-bottom: 0; font-size: 0.95rem; color: #94a3b8;">
+                        <p id="locked-summary" style="display: none; margin-top: 1.5rem; margin-bottom: 0; font-size: 0.95rem; color: var(--text-1);">
                         </p>
                     </div>
 
                     <!-- Category Breakdown Grid (unlocked by the email gate) -->
-                    <div id="breakdown-grid" style="display: none; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem;">
-                        <div class="check-card" style="background: rgba(18, 20, 26, 0.8); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 1.5rem;">
-                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">1. JSON-LD ENTITY SCHEMA</div>
+                    <div id="breakdown-grid" style="display: none; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 2.5rem;">
+                        <div class="check-card" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.5rem;">1. JSON-LD ENTITY SCHEMA</div>
                             <div id="check-schema-status" style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">--</div>
-                            <p id="check-schema-desc" style="font-size: 0.85rem; color: #94a3b8; margin: 0;"></p>
+                            <p id="check-schema-desc" style="font-size: 0.85rem; color: var(--text-1); margin: 0;"></p>
                         </div>
 
-                        <div class="check-card" style="background: rgba(18, 20, 26, 0.8); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 1.5rem;">
-                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">2. OPTIONAL llms.txt OVERVIEW</div>
+                        <div class="check-card" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.5rem;">2. OPTIONAL llms.txt OVERVIEW</div>
                             <div id="check-llms-status" style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">--</div>
-                            <p id="check-llms-desc" style="font-size: 0.85rem; color: #94a3b8; margin: 0;"></p>
+                            <p id="check-llms-desc" style="font-size: 0.85rem; color: var(--text-1); margin: 0;"></p>
                         </div>
 
-                        <div class="check-card" style="background: rgba(18, 20, 26, 0.8); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 1.5rem;">
-                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">3. SEARCH-CRAWLER ACCESS</div>
+                        <div class="check-card" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.5rem;">3. SEARCH-CRAWLER ACCESS</div>
                             <div id="check-robots-status" style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">--</div>
-                            <p id="check-robots-desc" style="font-size: 0.85rem; color: #94a3b8; margin: 0;"></p>
+                            <p id="check-robots-desc" style="font-size: 0.85rem; color: var(--text-1); margin: 0;"></p>
                         </div>
 
-                        <div class="check-card" style="background: rgba(18, 20, 26, 0.8); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 1.5rem;">
-                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">4. SEMANTIC HIERARCHY</div>
+                        <div class="check-card" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.5rem;">4. SEMANTIC HIERARCHY</div>
                             <div id="check-headings-status" style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">--</div>
-                            <p id="check-headings-desc" style="font-size: 0.85rem; color: #94a3b8; margin: 0;"></p>
+                            <p id="check-headings-desc" style="font-size: 0.85rem; color: var(--text-1); margin: 0;"></p>
                         </div>
 
-                        <div class="check-card" style="background: rgba(18, 20, 26, 0.8); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 1.5rem;">
-                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">5. ENTITY CONNECTIVITY</div>
+                        <div class="check-card" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.5rem;">5. ENTITY CONNECTIVITY</div>
                             <div id="check-entity-status" style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">--</div>
-                            <p id="check-entity-desc" style="font-size: 0.85rem; color: #94a3b8; margin: 0;"></p>
+                            <p id="check-entity-desc" style="font-size: 0.85rem; color: var(--text-1); margin: 0;"></p>
                         </div>
 
-                        <div class="check-card" style="background: rgba(18, 20, 26, 0.8); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 1.5rem;">
-                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">6. OPEN GRAPH TAGS</div>
+                        <div class="check-card" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.5rem;">6. OPEN GRAPH TAGS</div>
                             <div id="check-og-status" style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">--</div>
-                            <p id="check-og-desc" style="font-size: 0.85rem; color: #94a3b8; margin: 0;"></p>
+                            <p id="check-og-desc" style="font-size: 0.85rem; color: var(--text-1); margin: 0;"></p>
                         </div>
 
-                        <div class="check-card" style="background: rgba(18, 20, 26, 0.8); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 1.5rem;">
-                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">7. CRAWL &amp; IDENTITY SIGNALS</div>
+                        <div class="check-card" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--text-2); margin-bottom: 0.5rem;">7. CRAWL &amp; IDENTITY SIGNALS</div>
                             <div id="check-crawl-status" style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">--</div>
-                            <p id="check-crawl-desc" style="font-size: 0.85rem; color: #94a3b8; margin: 0;"></p>
+                            <p id="check-crawl-desc" style="font-size: 0.85rem; color: var(--text-1); margin: 0;"></p>
                         </div>
                     </div>
 
                     <!-- Email gate: unlocks the full breakdown and mails a copy of the report -->
-                    <div id="action-plan-gate" style="background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.9)); border: 1px solid rgba(0, 240, 255, 0.3); border-radius: 12px; padding: 2.5rem; margin-bottom: 3rem;">
-                        <h2 id="gate-heading" style="font-family: 'DM Sans', sans-serif; font-size: 1.8rem; margin-top: 0; margin-bottom: 0.75rem; color: #fff;">
+                    <div id="action-plan-gate" style="background: var(--bg-hero); border: 1px solid var(--accent-border); border-radius: 6px; padding: 2.25rem; margin-bottom: 3rem;">
+                        <h2 id="gate-heading" style="font-family: var(--font-display); font-size: 1.85rem; margin-top: 0; margin-bottom: 0.75rem; color: var(--text-0);">
                             Unlock Your Full Technical Scan Report
                         </h2>
-                        <p id="gate-copy" style="color: #cbd5e1; font-size: 1rem; margin-bottom: 1.5rem; line-height: 1.6;">
+                        <p id="gate-copy" style="color: var(--text-1); font-size: 1rem; margin-bottom: 1.5rem; line-height: 1.6;">
                             See every check we ran, a prioritized fix list, and an explanation of the technical signals that affect AI search discovery. We will email you a copy to keep.
                         </p>
 
@@ -268,60 +274,60 @@
 
                             <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
                                 <input type="text" id="author-name-input" aria-label="Your name or business name" placeholder="Your Name or Business Name" autocomplete="name" required
-                                    style="flex: 1 1 200px; padding: 0.85rem 1.2rem; background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 0.95rem; font-family: 'DM Sans', sans-serif;">
+                                    style="flex: 1 1 200px; padding: 0.85rem 1.2rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; color: var(--text-0); font-size: 0.95rem; font-family: 'DM Sans', sans-serif;">
                                 <input type="email" id="author-email-input" aria-label="Your email address" placeholder="Your Email Address" autocomplete="email" required
-                                    style="flex: 1 1 250px; padding: 0.85rem 1.2rem; background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 0.95rem; font-family: 'DM Sans', sans-serif;">
+                                    style="flex: 1 1 250px; padding: 0.85rem 1.2rem; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; color: var(--text-0); font-size: 0.95rem; font-family: 'DM Sans', sans-serif;">
                                 <button type="submit" id="pitch-submit-btn" class="btn-primary" style="padding: 0.85rem 2rem; cursor: pointer; white-space: nowrap;">
                                     Email My Full Report
                                 </button>
                             </div>
-                            <p style="font-size: 0.8rem; color: #64748b; margin-top: 0.85rem; margin-bottom: 0;">
-                                One email with your report. No spam, no sales call required (<a href="/privacy" style="color: #94a3b8;">privacy</a>).
+                            <p style="font-size: 0.8rem; color: var(--text-2); margin-top: 0.85rem; margin-bottom: 0;">
+                                One email with your report. No spam, no sales call required (<a href="/privacy" style="color: var(--accent);">privacy</a>).
                             </p>
                         </form>
 
                         <div id="pitch-loading" style="display: none; margin-top: 1.5rem; text-align: center;">
-                            <p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9rem; color: #00f0ff;">
+                            <p style="font-family: 'IBM Plex Mono', monospace; font-size: 0.9rem; color: var(--accent);">
                                 Compiling your full report and emailing you a copy...
                             </p>
                         </div>
 
                         <!-- Full prioritized fix list, revealed after unlock -->
                         <div id="full-recommendations-box" style="display: none; margin-top: 2rem;">
-                            <h3 style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85rem; color: #00f0ff; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">
+                            <h3 style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">
                                 Every Fix, In Priority Order
                             </h3>
-                            <ol id="full-recommendations-list" style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.7; padding-left: 1.25rem; margin: 0; display: flex; flex-direction: column; gap: 0.6rem;">
+                            <ol id="full-recommendations-list" style="color: var(--text-1); font-size: 0.95rem; line-height: 1.7; padding-left: 1.25rem; margin: 0; display: flex; flex-direction: column; gap: 0.6rem;">
                             </ol>
                         </div>
 
                         <!-- AI-extracted profile, revealed after unlock when the model returned one -->
-                        <div id="semantic-box" style="display: none; margin-top: 2rem; background: rgba(0,0,0,0.4); border: 1px solid rgba(56,189,248,0.25); border-radius: 8px; padding: 1.5rem;">
-                            <h3 style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85rem; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0; margin-bottom: 0.5rem;">
+                        <div id="semantic-box" style="display: none; margin-top: 2rem; background: #ffffff; border: 1px solid var(--accent-border); border-radius: 6px; padding: 1.5rem;">
+                            <h3 style="font-family: 'IBM Plex Mono', monospace; font-size: 0.85rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0; margin-bottom: 0.5rem;">
                                 What AI Currently Infers About Your Site
                             </h3>
-                            <p style="font-size: 0.85rem; color: #94a3b8; margin-top: 0; margin-bottom: 1rem;">
+                            <p style="font-size: 0.85rem; color: var(--text-2); margin-top: 0; margin-bottom: 1rem;">
                                 An AI model summarized publicly available page content. Other AI search systems may retrieve, interpret, or rank your site differently.
                             </p>
-                            <dl id="semantic-fields" style="display: grid; grid-template-columns: max-content 1fr; gap: 0.6rem 1.25rem; margin: 0; font-size: 0.95rem; color: #e2e8f0;"></dl>
+                            <dl id="semantic-fields" style="display: grid; grid-template-columns: max-content 1fr; gap: 0.6rem 1.25rem; margin: 0; font-size: 0.95rem; color: var(--text-0);"></dl>
                         </div>
 
                         <!-- Pitch Result Box -->
-                        <div id="pitch-result-box" style="display: none; margin-top: 2rem; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 1.5rem;">
+                        <div id="pitch-result-box" style="display: none; margin-top: 2rem; background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
                             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-                                <span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: #00f0ff; text-transform: uppercase;">
+                                <span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: var(--accent); text-transform: uppercase;">
                                     Custom Diagnosis &amp; Next Steps
                                 </span>
-                                <span id="pitch-pkg-badge" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; background: rgba(0,240,255,0.15); color: #00f0ff; padding: 0.25rem 0.75rem; border-radius: 12px;">
+                                <span id="pitch-pkg-badge" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; background: var(--accent-dim); color: var(--accent); padding: 0.25rem 0.75rem; border-radius: 12px;">
                                 </span>
                             </div>
-                            <div id="pitch-email-text" style="font-size: 0.95rem; line-height: 1.7; color: #e2e8f0; white-space: pre-wrap; font-family: 'DM Sans', sans-serif;">
+                            <div id="pitch-email-text" style="font-size: 0.95rem; line-height: 1.7; color: var(--text-1); white-space: pre-wrap; font-family: 'DM Sans', sans-serif;">
                             </div>
-                            <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); display: flex; gap: 1rem; flex-wrap: wrap;">
                                 <a href="/kits" class="btn-primary" style="font-size: 0.9rem; padding: 0.6rem 1.25rem;">
                                     See How We Fix This →
                                 </a>
-                                <a href="/#contact" class="btn-secondary" style="font-size: 0.9rem; padding: 0.6rem 1.25rem; background: rgba(255,255,255,0.05); color: #fff; border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; text-decoration: none;">
+                                <a href="/#contact" class="btn-secondary" style="font-size: 0.9rem; padding: 0.6rem 1.25rem;">
                                     Request 72-Hr DFY Fix Sprint ($750) →
                                 </a>
                             </div>
@@ -333,7 +339,7 @@
                 <div class="dfy-band" style="margin-top: 4rem;">
                     <div class="dfy-content">
                         <h3>Need Your AI Discovery Signals Engineered For You?</h3>
-                        <p style="color: #94a3b8; margin-top: 0.5rem; font-size: 1rem; line-height: 1.6;">
+                        <p style="color: var(--text-1); margin-top: 0.5rem; font-size: 1rem; line-height: 1.6;">
                             We engineer websites and JSON-LD entity graphs for businesses, professional practices, and authors—either injected into your existing website in 72 hours or built from the ground up.
                         </p>
                         <ul class="deliverables" style="margin-top: 1.5rem;" aria-label="Available services">
@@ -351,28 +357,28 @@
                 <!-- FAQ Section -->
                 <section class="faq" style="margin-top: 5rem;">
                     <div class="section-label">FREQUENTLY ASKED QUESTIONS</div>
-                    <h2 style="font-family: 'DM Sans', sans-serif; font-size: 2.2rem; margin-top: 0.5rem; margin-bottom: 2rem;">
+                    <h2 style="font-family: var(--font-display); font-size: 2.2rem; margin-top: 0.5rem; margin-bottom: 2rem;">
                         Understanding Generative Engine Optimization (GEO)
                     </h2>
 
-                    <div class="faq-list" style="display: flex; flex-direction: column; gap: 1.5rem;">
-                        <div class="faq-item" style="background: rgba(18, 20, 26, 0.6); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; padding: 1.5rem;">
-                            <h3 style="font-size: 1.15rem; color: #fff; margin-top: 0; margin-bottom: 0.5rem;">How does accurate JSON-LD schema help my business or author site?</h3>
-                            <p style="color: #94a3b8; line-height: 1.6; margin: 0;">
+                    <div class="faq-list" style="display: flex; flex-direction: column; gap: 1.25rem;">
+                        <div class="faq-item" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <h3 style="font-size: 1.15rem; color: var(--text-0); margin-top: 0; margin-bottom: 0.5rem;">How does accurate JSON-LD schema help my business or author site?</h3>
+                            <p style="color: var(--text-1); line-height: 1.6; margin: 0;">
                                 Accurate Schema.org structured data (such as <code>Organization</code>, <code>LocalBusiness</code>, <code>ProfessionalService</code>, <code>Service</code>, <code>FAQPage</code>, or <code>Person</code> and <code>Book</code>) helps AI search systems and crawlers interpret your identity, services, credentials, and FAQs without guesswork.
                             </p>
                         </div>
 
-                        <div class="faq-item" style="background: rgba(18, 20, 26, 0.6); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; padding: 1.5rem;">
-                            <h3 style="font-size: 1.15rem; color: #fff; margin-top: 0; margin-bottom: 0.5rem;">What is llms.txt, and is it required?</h3>
-                            <p style="color: #94a3b8; line-height: 1.6; margin: 0;">
+                        <div class="faq-item" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <h3 style="font-size: 1.15rem; color: var(--text-0); margin-top: 0; margin-bottom: 0.5rem;">What is llms.txt, and is it required?</h3>
+                            <p style="color: var(--text-1); line-height: 1.6; margin: 0;">
                                 An <code>/llms.txt</code> file is an optional proposed text overview for compatible retrieval tools. Major AI search products have not established it as a requirement for citation or discovery—clear on-page content, JSON-LD schema, and crawl access matter most.
                             </p>
                         </div>
 
-                        <div class="faq-item" style="background: rgba(18, 20, 26, 0.6); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; padding: 1.5rem;">
-                            <h3 style="font-size: 1.15rem; color: #fff; margin-top: 0; margin-bottom: 0.5rem;">What if my site is blocking AI crawlers in robots.txt?</h3>
-                            <p style="color: #94a3b8; line-height: 1.6; margin: 0;">
+                        <div class="faq-item" style="background: #ffffff; border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem;">
+                            <h3 style="font-size: 1.15rem; color: var(--text-0); margin-top: 0; margin-bottom: 0.5rem;">What if my site is blocking AI crawlers in robots.txt?</h3>
+                            <p style="color: var(--text-1); line-height: 1.6; margin: 0;">
                                 Check access for search crawlers such as <code>OAI-SearchBot</code>, <code>Claude-SearchBot</code>, <code>PerplexityBot</code>, and <code>Googlebot</code>. Training crawler policies (for example <code>GPTBot</code> or <code>ClaudeBot</code>) are separate choices and are not scored as search visibility failures.
                             </p>
                         </div>
@@ -387,7 +393,15 @@
         <div class="container">
             <div class="footer-inner">
                 <div class="footer-brand">
-                    <img src="/Images/sonexial_logo.png" alt="Sonexial" class="logo-mark" style="height: 80px; width: auto; margin-bottom: 0.5rem; display: block;">
+                    <a href="/" class="home-logo-link" aria-label="Sonexial Home">
+                        <svg class="brand-mark-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <circle cx="12" cy="12" r="9.5" stroke="#181c20" stroke-width="1.6"/>
+                            <line x1="9.2" y1="8.5" x2="9.2" y2="15.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+                            <line x1="12.2" y1="6.8" x2="12.2" y2="17.2" stroke="#181c20" stroke-width="1.7" stroke-linecap="round"/>
+                            <line x1="15.2" y1="10" x2="15.2" y2="14" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+                        </svg>
+                        <span class="brand-wordmark">Sonexial</span>
+                    </a>
                     <div class="footer-sub">Founded by <a href="https://brianplescher.com">Brian L. Plescher</a> · Grand Haven, MI · (616) 502-5320</div>
                 </div>
                 <div class="footer-badges">

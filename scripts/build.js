@@ -14,33 +14,7 @@ const rootFiles = fs.readdirSync(root).filter(file => {
 const scriptFiles = [];
 
 const HEADER_LOGO_LOCKUP_CSS = `
-/* Fine micro-dot grid in #site-header so the prominent tagline is razor sharp */
-body {
-  background-image: radial-gradient(circle, rgba(0, 240, 255, 0.025) 0.75px, transparent 0.75px);
-  background-size: 24px 24px;
-}
-
-#site-header {
-  background: rgba(5, 7, 10, 0.97) !important;
-}
-
-/* Option 1: Smaller, subtler waveform mark on left + larger, clearer SONEXIAL tagline */
-.home-logo {
-  display: block;
-  height: 70px;
-  width: auto;
-  margin: -7px 0;
-  mix-blend-mode: screen;
-}
-
-.home-logo-link {
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0;
-  text-decoration: none;
-}
-
-/* 3D Scroll-Morphing Signal & Constellation Stage */
+/* Subtle editorial scroll-progress hairline */
 #sonexial-scroll-progress {
   position: fixed;
   top: 0;
@@ -48,46 +22,14 @@ body {
   height: 2px;
   width: 0;
   background: var(--accent);
-  box-shadow: 0 0 10px var(--accent);
   z-index: 1200;
   pointer-events: none;
 }
 
-#sonexial-stage {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.45;
-  background: radial-gradient(ellipse at center, rgba(7, 10, 18, 0.45) 0%, rgba(0, 0, 0, 0.88) 100%);
-}
-
-#sonexial-stage canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-main, section, footer {
-  position: relative;
-  z-index: 1;
-}
-
-.hero .cafe-bg {
-  opacity: 0.18;
-}
-
-.hero .cafe-content.hero-centered {
-  background: radial-gradient(ellipse at center, rgba(5, 7, 11, 0.76) 0%, rgba(5, 7, 11, 0) 75%);
-  border-radius: 16px;
-}
-
-.problem, .outcomes, .geo-proof, .products, .process, .testimonials, .methodology, .faq, .contact {
-  background-color: rgba(8, 10, 14, 0.78);
-}
-
-.constellations-reading {
-  background-color: rgba(5, 7, 10, 0.86);
+/* Light editorial page-level section polish */
+.constellations-hero {
+  background: var(--bg-hero);
+  border-bottom: 1px solid rgba(24, 28, 32, 0.07);
 }
 `;
 
@@ -110,6 +52,12 @@ function rewriteHtml(filePath, assets) {
     let html = fs.readFileSync(filePath, 'utf8');
     html = html.replace(/href="(?:\.\.\/|\/)?styles\.css"/g, `href="/${assets.css}"`);
     html = html.replace(/src="(?:\.\.\/|\/)?script\.js"/g, `src="/${assets.js}"`);
+    if (!html.includes('family=Newsreader')) {
+        html = html.replace(
+            '</head>',
+            '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">\n</head>'
+        );
+    }
     html = html.replace(
         '"sameAs": ["https://brianplescher.com", "https://www.linkedin.com/in/brianplescher"]',
         '"sameAs": ["https://brianplescher.com", "https://www.linkedin.com/in/brianplescher", "https://www.facebook.com/profile.php?id=100064212331497"]'

@@ -65,7 +65,13 @@
   <header id="site-header">
     <div class="header-inner">
       <a href="/" class="home-logo-link" aria-label="Sonexial Home">
-        <img src="/Images/sonexial_logo.png" alt="Sonexial Logo" class="home-logo" width="206" height="56">
+        <svg class="brand-mark-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5" stroke="#181c20" stroke-width="1.6"/>
+          <line x1="9.2" y1="8.5" x2="9.2" y2="15.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+          <line x1="12.2" y1="6.8" x2="12.2" y2="17.2" stroke="#181c20" stroke-width="1.7" stroke-linecap="round"/>
+          <line x1="15.2" y1="10" x2="15.2" y2="14" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark">Sonexial</span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="/scan/">Free Scan</a>
@@ -86,413 +92,486 @@
   <!-- Main Content -->
   <main id="main-content">
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-      <div class="hero-grid-overlay"></div>
-      <div class="hero-inner">
-        <div class="cafe-content hero-centered">
-          <span class="hero-eyebrow">GENERATIVE ENGINE OPTIMIZATION (GEO) · GRAND HAVEN, MI</span>
-          <h1 class="cafe-question">When buyers ask AI who to trust, does your website answer—or disappear?</h1>
-          <p class="cafe-sub">
+    <!-- Ice-Blue Editorial Hero Banner -->
+    <section class="institute-hero" id="home">
+      <div class="institute-hero-inner">
+        <div>
+          <span class="institute-hero-eyebrow">Generative Engine Optimization (GEO) · Grand Haven, MI</span>
+          <h1>When buyers ask AI who to trust, does your website answer—or disappear?</h1>
+        </div>
+        <div class="institute-hero-aside">
+          <p>
             Sonexial engineers AI-ready websites, JSON-LD entity graphs, and 72-hour technical GEO fixes for businesses, professional practices, and authors.
           </p>
+          <form class="hero-scan-form" action="/scan/" method="GET" onsubmit="(function(f){var i=f.querySelector('#hero-scan-url');if(i){var v=i.value.trim();if(v&&!/^https?:\/\//i.test(v)){i.value='https://'+v;}}})(this)">
+            <input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" name="url" id="hero-scan-url" class="hero-scan-input" placeholder="Enter your website (e.g. yoursite.com)" aria-label="Enter your website" required>
+            <button type="submit" id="hero-scan-btn" class="btn-primary">Run Free Scan →</button>
+          </form>
+          <p class="hero-fine-print">
+            Free · No card · No call · Checks public JSON-LD schema, headings &amp; AI crawler rules in seconds.
+          </p>
+        </div>
+      </div>
+    </section>
 
-          <div class="hero-scan-box">
-            <form class="hero-scan-form" action="/scan/" method="GET" onsubmit="(function(f){var i=f.querySelector('#hero-scan-url');if(i){var v=i.value.trim();if(v&&!/^https?:\/\//i.test(v)){i.value='https://'+v;}}})(this)">
-              <input type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" name="url" id="hero-scan-url" class="hero-scan-input" placeholder="Enter your website (e.g. yoursite.com)" aria-label="Enter your website" required>
-              <button type="submit" id="hero-scan-btn" class="btn-primary">Run Free Scan →</button>
-            </form>
+    <!-- Sticky-Left / Scrolling-Right Editorial Split -->
+    <div class="editorial-split-wrap">
+      <div class="editorial-split">
 
-            <p class="hero-fine-print">
-              Free · No card · No call · Checks public JSON-LD schema, headings &amp; AI crawler rules in seconds.
+        <!-- STATIC / STICKY LEFT RAIL -->
+        <aside class="editorial-rail" aria-label="Sonexial overview and section index">
+          <div class="editorial-rail-card">
+            <span class="section-label">ENTITY ARCHITECTURE</span>
+            <h2>Engineered for discovery in AI-mediated search.</h2>
+            <p>
+              As buyers and readers ask ChatGPT, Perplexity, Claude, and Google AI Overviews who to hire or read, your website must be structured, verifiable, and quotable.
             </p>
-          </div>
-        </div>
-      </div>
-    </section>
+            <p class="rail-meta">
+              Sonexial · Grand Haven, MI<br>
+              Diagnostics, 72-Hour Fix Sprints &amp; Custom Builds
+            </p>
 
-    <!-- Problem Section -->
-    <section class="problem" id="problem">
-      <div class="container">
-        <span class="section-label">THE PROBLEM</span>
-        <h2>The old playbook is broken.</h2>
-        <p class="section-sub narrow-sub">
-          For fifteen years, businesses and authors were told to launch a pretty brochure site, stuff a few keywords, run ads, and wait. In 2026, that advice is a slow-motion burial.
-        </p>
-        <div class="problem-grid">
-          <div class="problem-card">
-            <span class="problem-num">01</span>
-            <h3>Directories &amp; marketplaces are checkout counters</h3>
-            <p>Google Business profiles, directories, and Amazon can close someone who already knows your name—but buyers increasingly ask ChatGPT, Perplexity, and AI Overviews who to hire or read before they ever click a listing.</p>
-          </div>
-          <div class="problem-card">
-            <span class="problem-num">02</span>
-            <h3>Google sends fewer clicks</h3>
-            <p>AI Overviews answer high-intent comparisons directly, which means your website has to do the heavy lifting of making your services, credentials, and catalog verifiable and quotable.</p>
-          </div>
-          <div class="problem-card">
-            <span class="problem-num">03</span>
-            <h3>Most business &amp; author sites are invisible to AI</h3>
-            <p>Even expensive, polished websites routinely lack the semantic heading hierarchy, entity clarity, JSON-LD schema markup, and crawler rules that modern retrieval systems use.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+            <!-- Architectural SVG Diagram: Entity Graph & Retrieval Geometry -->
+            <div class="diagram-frame">
+              <svg viewBox="0 0 360 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing structured entity graph connecting JSON-LD schema, crawlers, and AI retrieval">
+                <defs>
+                  <pattern id="grid-sm" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.7"/>
+                  </pattern>
+                </defs>
+                <rect width="360" height="210" fill="url(#grid-sm)"/>
+                <!-- Dashed construction arcs & center axis -->
+                <line x1="180" y1="8" x2="180" y2="202" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="4 4"/>
+                <circle cx="180" cy="112" r="76" fill="none" stroke="#334155" stroke-width="0.9"/>
+                <circle cx="180" cy="112" r="46" fill="none" stroke="#64748b" stroke-width="0.75" stroke-dasharray="3 3"/>
+                <!-- Pastel architectural blocks -->
+                <rect x="24" y="26" width="76" height="40" fill="#ffffff" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3 2"/>
+                <text x="62" y="44" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#334155">HTML / H1</text>
+                <text x="62" y="56" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="8" fill="#64748b">Semantic Tree</text>
 
-    <!-- Lead Magnet / GEO Shift Section -->
-    <section class="lead-magnet" id="geo-shift">
-      <div class="container">
-        <span class="section-label">THE SHIFT</span>
-        <h2>Meet GEO: the SEO of the AI era.</h2>
-        <p class="section-sub narrow-sub">
-          Generative Engine Optimization (GEO) builds on proven technical SEO with accessible pages, factual service or catalog content, and explicit structured data. These foundations help search tools interpret your business accurately, though no ethical service can guarantee placement in an AI-generated answer.
-        </p>
-        <div class="lead-magnet-full">
-          <div class="lead-magnet-body">
-            <div class="lead-magnet-points">
-              <div class="checklist-point">
-                <span class="checklist-num">01</span>
-                <div>
-                  <strong>Clean semantic site structure</strong>
-                  <p>Clear H1/H2 headings, explicit service scopes, and structured FAQs help human buyers and automated parsers extract key facts without guesswork.</p>
-                </div>
-              </div>
-              <div class="checklist-point">
-                <span class="checklist-num">02</span>
-                <div>
-                  <strong>Connected entity &amp; credential graph</strong>
-                  <p>Clarifies relationships between your organization, founders, practice areas, books, locations, and verified external profiles, reducing entity ambiguity.</p>
-                </div>
-              </div>
-              <div class="checklist-point">
-                <span class="checklist-num">03</span>
-                <div>
-                  <strong>Machine-readable JSON-LD &amp; crawler clarity</strong>
-                  <p>Structured data describes your services, FAQs, and official profiles, paired with clean robots.txt search-bot directives and an optional llms.txt overview.</p>
-                </div>
-              </div>
+                <rect x="252" y="22" width="88" height="44" fill="#cfe8ff" stroke="#1d4ed8" stroke-width="0.9"/>
+                <text x="296" y="42" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#1e3a8a">JSON-LD</text>
+                <text x="296" y="54" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="8" fill="#1e40af">Entity Graph</text>
+
+                <rect x="86" y="138" width="44" height="44" fill="#cfe8ff" stroke="#1d4ed8" stroke-width="0.9"/>
+                <line x1="108" y1="138" x2="108" y2="182" stroke="#1d4ed8" stroke-width="0.6" opacity="0.5"/>
+                <line x1="86" y1="160" x2="130" y2="160" stroke="#1d4ed8" stroke-width="0.6" opacity="0.5"/>
+
+                <circle cx="180" cy="112" r="18" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+                <circle cx="180" cy="112" r="5" fill="#181c20"/>
+
+                <!-- Connector curves -->
+                <path d="M 100 46 Q 145 52 168 98" fill="none" stroke="#334155" stroke-width="0.9"/>
+                <path d="M 252 44 Q 214 54 192 98" fill="none" stroke="#1d4ed8" stroke-width="0.9"/>
+                <path d="M 130 160 Q 158 148 170 126" fill="none" stroke="#334155" stroke-width="0.9"/>
+                <path d="M 196 120 Q 245 142 292 152" fill="none" stroke="#334155" stroke-width="0.9" stroke-dasharray="3 2"/>
+
+                <rect x="242" y="140" width="96" height="36" fill="#ffffff" stroke="#334155" stroke-width="0.9"/>
+                <text x="290" y="156" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="#181c20">AI CITATION</text>
+                <text x="290" y="168" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="8" fill="#475569">Verifiable Source</text>
+              </svg>
             </div>
-            <div class="lead-magnet-cta-block">
-              <div class="lead-magnet-badge-stack">
-                <span class="lm-badge">EXISTING SITES</span>
-                <span class="lm-badge">GEO GAP ANALYSIS</span>
-                <span class="lm-badge">FREE SCAN</span>
-              </div>
-              <div class="intro-video-wrap" style="margin: 0.25rem 0;">
-                <video
-                  src="/Images/sonexial-intro-web.mp4#t=0.5"
-                  controls
-                  playsinline
-                  preload="metadata"
-                  aria-label="30-second Sonexial AI search readiness scanner overview"
-                  onplay="if(typeof gtag==='function'){gtag('event','intro_video_play',{location:'homepage_geo_shift'});}"
-                  style="width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; border: 1px solid rgba(0, 240, 255, 0.22); background: #05070a; display: block;">
-                </video>
-                <p style="font-family: var(--font-mono); font-size: 0.72rem; color: #94a3b8; margin-top: 0.5rem; margin-bottom: 0; letter-spacing: 0.04em;">
-                  30-SEC OVERVIEW · HOW THE FREE SCAN WORKS
+            <p class="diagram-caption">FIG 01 · SEMANTIC STRUCTURE → ENTITY GRAPH → AI RETRIEVAL</p>
+
+            <nav class="rail-nav" aria-label="On this page">
+              <a href="#problem" class="active">The Problem</a>
+              <a href="#geo-shift">GEO Shift</a>
+              <a href="#geo-proof">The Stack</a>
+              <a href="#products">Packages</a>
+              <a href="#process">Process</a>
+              <a href="#founder">Founder</a>
+              <a href="#faq">FAQ</a>
+              <a href="#contact">Contact</a>
+            </nav>
+          </div>
+        </aside>
+
+        <!-- SCROLLING RIGHT COLUMN -->
+        <div class="editorial-stream">
+
+          <!-- Card 1: The Problem -->
+          <section class="editorial-card" id="problem">
+            <div class="editorial-card-split">
+              <div>
+                <span class="card-eyebrow">01 · THE PROBLEM</span>
+                <h2>The old playbook is broken.</h2>
+                <p>
+                  For fifteen years, businesses and authors were told to launch a pretty brochure site, stuff a few keywords, run ads, and wait. In 2026, that advice is a slow-motion burial.
                 </p>
               </div>
-              <p class="lead-magnet-cta-copy">
-                Have an existing website? Check your public schema markup, crawler directives, and entity signals — then see exactly what to fix.
+              <!-- Architectural Perspective Diagram (DeepMind mint/grid style) -->
+              <div class="diagram-frame">
+                <svg viewBox="0 0 240 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Perspective diagram showing shift from blue links to direct AI answers">
+                  <rect width="240" height="190" fill="#fbfdff"/>
+                  <!-- Top mint zone -->
+                  <rect x="20" y="16" width="200" height="62" fill="#bbf7d0" fill-opacity="0.72" stroke="#15803d" stroke-width="0.7"/>
+                  <!-- Perspective grid lines -->
+                  <g stroke="#64748b" stroke-width="0.65">
+                    <line x1="20" y1="47" x2="220" y2="47"/>
+                    <line x1="20" y1="78" x2="220" y2="78"/>
+                    <line x1="20" y1="112" x2="220" y2="112"/>
+                    <line x1="20" y1="146" x2="220" y2="146"/>
+                    <line x1="20" y1="176" x2="220" y2="176"/>
+                    <line x1="120" y1="16" x2="120" y2="176" stroke-dasharray="3 3"/>
+                    <line x1="120" y1="16" x2="36" y2="176" stroke-dasharray="2 3"/>
+                    <line x1="120" y1="16" x2="204" y2="176" stroke-dasharray="2 3"/>
+                    <line x1="120" y1="16" x2="76" y2="176" stroke-dasharray="2 3"/>
+                    <line x1="120" y1="16" x2="164" y2="176" stroke-dasharray="2 3"/>
+                  </g>
+                  <!-- Concentric target node -->
+                  <circle cx="120" cy="112" r="24" fill="#bbf7d0" fill-opacity="0.75" stroke="#181c20" stroke-width="0.8"/>
+                  <circle cx="120" cy="112" r="14" fill="#86efac" fill-opacity="0.7" stroke="#181c20" stroke-width="0.75"/>
+                  <circle cx="120" cy="112" r="4" fill="#181c20"/>
+                  <!-- Trajectory curve -->
+                  <path d="M 120 112 Q 152 68 196 42" fill="none" stroke="#181c20" stroke-width="1.2"/>
+                  <circle cx="196" cy="42" r="3.5" fill="#181c20"/>
+                  <text x="26" y="30" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#14532d">AI ANSWER LAYER</text>
+                  <text x="26" y="169" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#475569">LEGACY DIRECTORIES</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="editorial-list-grid" style="margin-top: 1.5rem;">
+              <div class="editorial-subcard">
+                <span class="card-eyebrow">01 · CHECKOUT COUNTERS</span>
+                <h3>Directories &amp; marketplaces close known names</h3>
+                <p style="font-size: 0.9rem;">Google Business profiles, directories, and Amazon can close someone who already knows your name—but buyers increasingly ask ChatGPT, Perplexity, and AI Overviews who to hire or read before they ever click a listing.</p>
+              </div>
+              <div class="editorial-subcard">
+                <span class="card-eyebrow">02 · ZERO-CLICK SHIFT</span>
+                <h3>Google sends fewer clicks</h3>
+                <p style="font-size: 0.9rem;">AI Overviews answer high-intent comparisons directly, which means your website has to do the heavy lifting of making your services, credentials, and catalog verifiable and quotable.</p>
+              </div>
+            </div>
+            <div class="editorial-subcard" style="margin-top: 1rem;">
+              <span class="card-eyebrow">03 · STRUCTURAL BLIND SPOTS</span>
+              <h3>Most business &amp; author sites are invisible to AI</h3>
+              <p style="font-size: 0.9rem;">Even expensive, polished websites routinely lack the semantic heading hierarchy, entity clarity, JSON-LD schema markup, and crawler rules that modern retrieval systems use.</p>
+            </div>
+          </section>
+
+          <!-- Card 2: The Shift / GEO -->
+          <section class="editorial-card" id="geo-shift">
+            <span class="card-eyebrow">02 · THE SHIFT</span>
+            <h2>Meet GEO: the SEO of the AI era.</h2>
+            <p style="margin-bottom: 1.25rem;">
+              Generative Engine Optimization (GEO) builds on proven technical SEO with accessible pages, factual service or catalog content, and explicit structured data. These foundations help search tools interpret your business accurately, though no ethical service can guarantee placement in an AI-generated answer.
+            </p>
+
+            <div class="editorial-list-grid" style="grid-template-columns: 1fr;">
+              <div class="editorial-subcard">
+                <strong>01 · Clean semantic site structure</strong>
+                <p style="font-size: 0.9rem; margin-top: 0.35rem;">Clear H1/H2 headings, explicit service scopes, and structured FAQs help human buyers and automated parsers extract key facts without guesswork.</p>
+              </div>
+              <div class="editorial-subcard">
+                <strong>02 · Connected entity &amp; credential graph</strong>
+                <p style="font-size: 0.9rem; margin-top: 0.35rem;">Clarifies relationships between your organization, founders, practice areas, books, locations, and verified external profiles, reducing entity ambiguity.</p>
+              </div>
+              <div class="editorial-subcard">
+                <strong>03 · Machine-readable JSON-LD &amp; crawler clarity</strong>
+                <p style="font-size: 0.9rem; margin-top: 0.35rem;">Structured data describes your services, FAQs, and official profiles, paired with clean robots.txt search-bot directives and an optional llms.txt overview.</p>
+              </div>
+            </div>
+
+            <div class="intro-video-wrap" style="margin-top: 1.5rem;">
+              <video
+                src="/Images/sonexial-intro-web.mp4#t=0.5"
+                controls
+                playsinline
+                preload="metadata"
+                aria-label="30-second Sonexial AI search readiness scanner overview"
+                onplay="if(typeof gtag==='function'){gtag('event','intro_video_play',{location:'homepage_geo_shift'});}"
+                style="width: 100%; aspect-ratio: 16 / 9; border-radius: 4px; border: 1px solid var(--border); background: #0f172a; display: block;">
+              </video>
+              <p class="diagram-caption">30-SEC OVERVIEW · HOW THE FREE SCAN WORKS</p>
+            </div>
+            <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
+              <a href="/scan/" class="btn-primary">Run the Free AI Visibility Scan →</a>
+              <span style="font-size: 0.82rem; color: var(--text-2);">Free · No card · No call · Results in seconds</span>
+            </div>
+          </section>
+
+          <!-- Card 3: Outcomes & Engineered Stack -->
+          <section class="editorial-card" id="geo-proof">
+            <span class="card-eyebrow" id="outcomes">03 · WHAT GETS ENGINEERED</span>
+            <h2>The GEO + On-Page SEO stack inside every project.</h2>
+            <p style="margin-bottom: 1.25rem;">
+              Keep the website and designer you already like—we can inject the complete technical stack in 72 hours, or build a brand-new platform from the ground up.
+            </p>
+
+            <!-- Technical Readiness Signal Chart (SVG) -->
+            <div class="diagram-frame" style="margin-bottom: 1.5rem;">
+              <svg viewBox="0 0 560 155" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bar diagram comparing typical brochure site signals against Sonexial engineered GEO readiness">
+                <rect width="560" height="155" fill="#fbfdff"/>
+                <g stroke="#e2e8f0" stroke-width="0.8">
+                  <line x1="165" y1="22" x2="165" y2="132"/>
+                  <line x1="255" y1="22" x2="255" y2="132" stroke-dasharray="3 3"/>
+                  <line x1="345" y1="22" x2="345" y2="132" stroke-dasharray="3 3"/>
+                  <line x1="435" y1="22" x2="435" y2="132" stroke-dasharray="3 3"/>
+                  <line x1="525" y1="22" x2="525" y2="132"/>
+                </g>
+                <!-- Labels -->
+                <g font-family="IBM Plex Mono, monospace" font-size="9" fill="#475569">
+                  <text x="155" y="42" text-anchor="end">JSON-LD Entity Graph</text>
+                  <text x="155" y="68" text-anchor="end">Heading &amp; Meta SEO</text>
+                  <text x="155" y="94" text-anchor="end">AI Crawler Rules</text>
+                  <text x="155" y="120" text-anchor="end">FAQ &amp; Authority Copy</text>
+                </g>
+                <!-- Baseline vs Engineered Bars -->
+                <rect x="165" y="30" width="68" height="16" fill="#e2e8f0"/>
+                <rect x="165" y="30" width="340" height="16" fill="#cfe8ff" stroke="#1d4ed8" stroke-width="0.9"/>
+                <text x="512" y="42" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#1e3a8a">95%</text>
+
+                <rect x="165" y="56" width="142" height="16" fill="#e2e8f0"/>
+                <rect x="165" y="56" width="328" height="16" fill="#bbf7d0" stroke="#15803d" stroke-width="0.9"/>
+                <text x="500" y="68" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#14532d">92%</text>
+
+                <rect x="165" y="82" width="108" height="16" fill="#e2e8f0"/>
+                <rect x="165" y="82" width="348" height="16" fill="#cfe8ff" stroke="#1d4ed8" stroke-width="0.9"/>
+                <text x="518" y="94" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#1e3a8a">98%</text>
+
+                <rect x="165" y="108" width="90" height="16" fill="#e2e8f0"/>
+                <rect x="165" y="108" width="320" height="16" fill="#bbf7d0" stroke="#15803d" stroke-width="0.9"/>
+                <text x="492" y="120" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#14532d">90%</text>
+
+                <text x="165" y="146" font-family="IBM Plex Mono, monospace" font-size="8" fill="#64748b">0%</text>
+                <text x="345" y="146" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="#64748b">50% TYPICAL SITE</text>
+                <text x="525" y="146" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="8" fill="#181c20">100% TARGET</text>
+              </svg>
+            </div>
+
+            <div class="editorial-list-grid">
+              <div class="editorial-subcard">
+                <strong>Entity &amp; Offer Schema (JSON-LD)</strong>
+                <p style="font-size: 0.88rem; margin-top: 0.3rem;">Machine-readable code connecting your Organization, LocalBusiness, ProfessionalService, or Author/Book graph with consistent sameAs links.</p>
+              </div>
+              <div class="editorial-subcard">
+                <strong>On-Page SEO &amp; Heading Hierarchy</strong>
+                <p style="font-size: 0.88rem; margin-top: 0.3rem;">Single unique H1 tags, 50–60 char Title Tags, 120–155 char Meta Descriptions, descriptive alt text, and clean H2/H3 topic clusters.</p>
+              </div>
+              <div class="editorial-subcard">
+                <strong>Sourceable Authority Summaries</strong>
+                <p style="font-size: 0.88rem; margin-top: 0.3rem;">Concise, factual positioning statements and bios engineered to be quoted accurately without false ranking promises.</p>
+              </div>
+              <div class="editorial-subcard">
+                <strong>Buyer &amp; Reader FAQ Architecture</strong>
+                <p style="font-size: 0.88rem; margin-top: 0.3rem;">Structured FAQPage schema answering the exact high-intent questions your prospects ask AI assistants.</p>
+              </div>
+              <div class="editorial-subcard">
+                <strong>Search Crawler Rules &amp; llms.txt</strong>
+                <p style="font-size: 0.88rem; margin-top: 0.3rem;">Explicit robots.txt permissions for OAI-SearchBot, Claude-SearchBot, PerplexityBot, and Googlebot, plus an optional llms.txt map.</p>
+              </div>
+              <div class="editorial-subcard">
+                <strong>Canonical &amp; Open Graph Precision</strong>
+                <p style="font-size: 0.88rem; margin-top: 0.3rem;">Self-referencing canonicals, shallow internal-link crawl depth, and periodic monitoring to catch schema regressions.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Card 4: Products & Pricing -->
+          <section class="editorial-card" id="products">
+            <span class="card-eyebrow">04 · WHAT WE OFFER</span>
+            <h2>Start free. Fix your existing site or build a new one.</h2>
+            <p>
+              Run the free scan on your existing domain, order an automated 30-page diagnostic with ready-to-paste code, or have our studio engineer and install the fixes for you in 72 hours.
+            </p>
+
+            <div class="editorial-list-grid">
+              <div class="editorial-subcard is-featured">
+                <span class="card-eyebrow">START FREE · 00</span>
+                <h3>Free AI Visibility Scan</h3>
+                <div class="sub-price">Free</div>
+                <p style="font-size: 0.88rem;">Scan any SMB, professional practice, or author website — checking JSON-LD schema, headings, canonicals, and AI crawler rules in seconds.</p>
+                <ul>
+                  <li>Technical-readiness score and grade</li>
+                  <li>Top critical failures named immediately</li>
+                  <li>Full report emailed to you</li>
+                  <li>No call, no card</li>
+                </ul>
+                <a href="/scan/" class="btn-primary">Run the Free Scan →</a>
+              </div>
+
+              <div class="editorial-subcard">
+                <span class="card-eyebrow">ALL OFFERINGS</span>
+                <h3>Diagnostics, Sprints &amp; Builds</h3>
+                <div class="sub-price">$99 – $3,000</div>
+                <p style="font-size: 0.88rem;">Self-serve code packs, turnkey 72-hour schema &amp; GEO injection on your existing site, or complete custom builds.</p>
+                <ul>
+                  <li>30-Page GEO + On-Page SEO Diagnostic — $297</li>
+                  <li>72-Hour DFY GEO &amp; SEO Fix Sprint — $750</li>
+                  <li>Launch Website Build (3 Pages) — $497–$997</li>
+                  <li>Full Entity Platform Build (10 Pages) — $3,000</li>
+                  <li>Ongoing GEO &amp; SEO Retainer — $300/mo</li>
+                  <li>Indie Author Amazon Visibility Kit — $99</li>
+                </ul>
+                <a href="/kits" class="btn-secondary">Compare All Packages →</a>
+              </div>
+            </div>
+
+            <div class="editorial-subcard" style="margin-top: 1.25rem;">
+              <h3>Which option fits your situation?</h3>
+              <ul>
+                <li><strong>Free AI Visibility Scan ($0)</strong> if you want an instant check of your homepage's public signals.</li>
+                <li><strong>30-Page GEO + On-Page SEO Diagnostic ($297)</strong> if you have a web person and want a 30-page audit plus ready-to-paste JSON-LD, robots.txt, llms.txt, and optimized Title Tags, Meta Descriptions, H1s, and image alt text.</li>
+                <li><strong>72-Hour DFY GEO &amp; On-Page SEO Fix Sprint ($750)</strong> if you like your current website design and want our studio to engineer and install both the AI-readiness GEO stack and foundational On-Page SEO fixes this week.</li>
+                <li><strong>Launch Site ($497–$997) or Full Platform ($3,000)</strong> if you need a fast, modern, done-for-you website engineered with GEO from the ground up.</li>
+                <li><strong>Amazon Visibility Kit ($99)</strong> if you are an author optimizing KDP categories, keywords, and book descriptions.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Card 5: The Process -->
+          <section class="editorial-card" id="process">
+            <span class="card-eyebrow">05 · THE PROCESS</span>
+            <h2>Built for busy owners and authors who hate sales calls.</h2>
+            <p style="margin-bottom: 1.25rem;">
+              The Free Scan, the $297 GEO Diagnostic, and the $750 72-Hour Fix Sprint require zero phone calls. Full custom website builds start with a focused 20-minute architecture review.
+            </p>
+            <div class="editorial-list-grid" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+              <div class="editorial-subcard">
+                <span class="card-eyebrow">STEP 01</span>
+                <h3>Audit the Signal Gap</h3>
+                <p style="font-size: 0.88rem;">Our crawler inspects up to 30 pages, scores ~35 technical signals per page, and ranks every fix by Impact vs. Effort.</p>
+              </div>
+              <div class="editorial-subcard">
+                <span class="card-eyebrow">STEP 02</span>
+                <h3>Inject or Rebuild</h3>
+                <p style="font-size: 0.88rem;">Keep your existing site and let us install your custom JSON-LD, FAQ schema, and crawler rules in 72 hours—or commission a full build.</p>
+              </div>
+              <div class="editorial-subcard">
+                <span class="card-eyebrow">STEP 03</span>
+                <h3>Verify &amp; Monitor</h3>
+                <p style="font-size: 0.88rem;">We re-run the diagnostic after deployment to verify your new technical readiness score (typically 90+/100) and optionally monitor monthly.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Card 6: Meet the Founder -->
+          <section class="editorial-card" id="founder">
+            <span class="card-eyebrow">06 · FOUNDER &amp; PRINCIPAL STRATEGIST</span>
+            <h2>Meet the Founder</h2>
+            <div class="editorial-founder-row">
+              <img src="/Images/brian_founder_1080x1440.png" alt="Brian Plescher, Founder of Sonexial" width="1080" height="1440" loading="lazy">
+              <div>
+                <p style="margin-bottom: 0.9rem;">
+                  <strong><a href="https://brianplescher.com" style="text-decoration: underline; text-underline-offset: 3px;">Brian Plescher</a> is the founder of Sonexial.</strong> Based in Grand Haven, Michigan, he combines enterprise operations leadership, AI model evaluation, and published authorship to help businesses and creators stay visible as search shifts from blue links to AI answers.
+                </p>
+                <p style="margin-bottom: 0.9rem;">
+                  Before founding Sonexial, Brian led multi-shift operations and HR strategy inside a 1,200-person Amazon fulfillment center, managed large-scale retail operations, and worked as an AI evaluation and data analysis consultant training frontier language models.
+                </p>
+                <p style="margin-bottom: 1rem;">
+                  <a href="/about" style="color: var(--accent); font-weight: 500;">Read more about Brian and the engineering behind Sonexial →</a>
+                </p>
+                <div style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-2); line-height: 1.7; border-top: 1px solid var(--border); padding-top: 0.85rem;">
+                  <div>→ MS in Management, Strategy, and Leadership — Michigan State University</div>
+                  <div>→ Executive Education in Accelerated Management — Yale School of Management</div>
+                  <div>→ Former Amazon Operations &amp; HRBP Leader (Six Sigma Yellow Belt) · AI Evaluator · Published Author</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Card 7: FAQ -->
+          <section class="editorial-card" id="faq">
+            <span class="card-eyebrow">07 · FAQ</span>
+            <h2>Questions.</h2>
+            <div class="faq-list" style="margin-top: 1rem;">
+              <div class="faq-item">
+                <button class="faq-q" type="button" aria-expanded="false">
+                  What is GEO and why does my business or author website need it?
+                  <span class="faq-arrow" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a" hidden>
+                  <p>Generative Engine Optimization (GEO) means structuring your website so AI-assisted search tools (ChatGPT Search, Perplexity, Claude, Google AI Overviews) and traditional crawlers can cleanly parse who you are, what services or books you offer, where you operate, and why you are credible. While no service can guarantee AI citations, missing entity schema and broken hierarchy make your site much harder for machines to verify.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" type="button" aria-expanded="false">
+                  Can you add GEO to my existing website without replacing my web designer?
+                  <span class="faq-arrow" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a" hidden>
+                  <p>Yes. That is why we offer the $297 GEO Diagnostic (which gives your current web person ready-to-paste JSON-LD, robots.txt, and llms.txt files) and the $750 72-Hour Done-For-You Fix Sprint (where we inject the technical schema and semantic fixes directly into your WordPress, Squarespace, Wix, Shopify, Webflow, or custom site without altering your visual design).</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" type="button" aria-expanded="false">
+                  How is the $297 GEO Diagnostic different from a Semrush or agency SEO audit?
+                  <span class="faq-arrow" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a" hidden>
+                  <p>Generic SEO audits dump 140 unranked warnings on your desk and leave you to write the code. Our $297 Diagnostic pairs a full On-Page SEO review (Title Tags, Meta Descriptions, single H1 hierarchy, image alt text, canonicals, and internal linking) with Generative Engine Optimization—ranking every issue in an Impact vs. Effort matrix and drafting ready-to-paste Organization/Service/Book JSON-LD, FAQ schema, robots.txt, and llms.txt.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" type="button" aria-expanded="false">
+                  Do I have to get on a sales call?
+                  <span class="faq-arrow" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a" hidden>
+                  <p>Never for the Free Scan, the $297 GEO Diagnostic, the $99 Amazon Visibility Kit, or the $750 72-Hour GEO Fix Sprint. If you want a full custom website build ($997–$3,000), we can scope it entirely over email or schedule a focused 20-minute architecture call.</p>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-q" type="button" aria-expanded="false">
+                  What if I buy the $297 Diagnostic and then decide I want you to implement it?
+                  <span class="faq-arrow" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-a" hidden>
+                  <p>We credit 100% of your $297 GEO Diagnostic fee toward our 72-Hour Done-For-You GEO Fix Sprint or any full website build within 14 days.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Card 8: Contact -->
+          <section class="editorial-card" id="contact">
+            <span class="card-eyebrow">08 · CONTACT</span>
+            <h2>Your next client or reader is already asking AI who to choose.</h2>
+            <p style="margin-bottom: 1.5rem;">
+              Tell us what you need—whether it’s a 72-hour GEO fix on your current site, a full platform build, or a question about your diagnostic score.
+            </p>
+            <form class="contact-form" id="contact-form" name="homepage-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?success=true">
+              <input type="hidden" name="form-name" value="homepage-contact">
+              <p hidden>
+                <label>Don’t fill this out if you’re human: <input type="text" name="bot-field"></label>
               </p>
-              <a href="/scan/" class="btn-primary">Run the Free AI Visibility Scan</a>
-              <p class="lead-magnet-fine">Free · No card · No call · Results in seconds</p>
-            </div>
-          </div>
+              <div class="form-two-col">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required placeholder="Your name" autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required placeholder="your@email.com" autocomplete="email">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="interest">I'm interested in</label>
+                <select id="interest" name="interest" required>
+                  <option value="" disabled selected>Select your situation or service</option>
+                  <option value="dfy-sprint">72-Hour Done-For-You GEO &amp; SEO Fix Sprint ($750 — Keep Existing Site)</option>
+                  <option value="diagnostic">30-Page GEO + On-Page SEO Diagnostic ($297)</option>
+                  <option value="smb-build">Business / Practice AI-Ready Website Build ($997–$3,000)</option>
+                  <option value="starter">Author Starter Website ($497)</option>
+                  <option value="platform">Author Platform — Multiple Books ($3,000)</option>
+                  <option value="amazon-kit">Amazon Visibility Kit for Authors ($99)</option>
+                  <option value="retainer">Ongoing GEO &amp; SEO Monthly Retainer ($300/mo)</option>
+                  <option value="constellations">Sonexial Constellations — Essay / Contribution / Dialogue</option>
+                  <option value="other">General / Agency Partnership Question</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Website URL &amp; Goals</label>
+                <textarea id="message" name="message" required placeholder="Share your website URL and what you'd like to accomplish"></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Send Message →</button>
+            </form>
+          </section>
+
         </div>
       </div>
-    </section>
-
-    <!-- Outcomes Section -->
-    <section class="outcomes" id="outcomes">
-      <div class="container">
-        <span class="section-label">OUTCOMES</span>
-        <h2>What you get.</h2>
-        <div class="outcomes-grid">
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Technical Discovery Readiness:</strong> Explicit business, service, and author facts make your site easier for search systems to parse without false ranking promises.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Verified Entity Identity:</strong> Consistent sameAs links to LinkedIn, Google Business, directories, or book retailers make your authority easier to confirm.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Zero-Disruption Implementation:</strong> Keep the website and designer you already like—we can inject the complete technical GEO stack in 72 hours, or build a brand-new platform.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Ongoing Technical Monitoring:</strong> Periodic diagnostics catch schema regressions, crawl blocks, and new query opportunities as AI search evolves.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- GEO Proof Section -->
-    <section class="geo-proof" id="geo-proof">
-      <div class="container">
-        <span class="section-label">WHAT GETS ENGINEERED</span>
-        <h2>The GEO + On-Page SEO stack inside every project.</h2>
-        <div class="outcomes-grid">
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Entity &amp; Offer Schema (JSON-LD):</strong> Machine-readable code connecting your Organization, LocalBusiness, ProfessionalService, or Author/Book graph.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>On-Page SEO &amp; Heading Hierarchy:</strong> Single unique H1 tags, 50–60 char Title Tags, 120–155 char Meta Descriptions, descriptive image alt text, and clean H2/H3 topic clusters.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Sourceable Authority Summaries:</strong> Concise, factual positioning statements and bios engineered to be quoted accurately.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Buyer &amp; Reader FAQ Architecture:</strong> Structured FAQPage schema answering the exact high-intent questions your prospects ask AI assistants.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Search Crawler Rules &amp; Optional llms.txt:</strong> Explicit robots.txt permissions for OAI-SearchBot, Claude-SearchBot, PerplexityBot, and Googlebot, plus an optional llms.txt map.</p>
-          </div>
-          <div class="outcome-item">
-            <span class="outcome-check">✓</span>
-            <p><strong>Canonical, Internal Link &amp; Open Graph Precision:</strong> Self-referencing canonicals, shallow internal-link crawl depth, and social metadata that eliminate indexing ambiguity.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Products Section -->
-    <section class="products" id="products">
-      <div class="container">
-        <span class="section-label">WHAT WE OFFER</span>
-        <h2>Start free. Fix your existing site or build a new one.</h2>
-        <p class="section-sub narrow-sub">
-          Run the free scan on your existing domain, order an automated 30-page diagnostic with ready-to-paste code, or have our studio engineer and install the fixes for you in 72 hours.
-        </p>
-
-        <div class="flagship-row">
-          <div class="product-card flagship-card">
-            <div class="card-header">
-              <span class="card-tag">START FREE</span>
-              <span class="card-id">00</span>
-            </div>
-            <h3>Free AI Visibility Scan</h3>
-            <p class="card-desc">Scan any SMB, professional practice, or author website — checking JSON-LD schema, headings, canonicals, and AI crawler rules in seconds.</p>
-            <p class="card-best-for"><strong>Best for:</strong> business owners, partners, and authors who want to see their exact technical gaps before spending a dollar.</p>
-            <ul class="deliverables">
-              <li><span class="check">→</span> Technical-readiness score and grade</li>
-              <li><span class="check">→</span> Top critical failures named immediately</li>
-              <li><span class="check">→</span> Full report emailed to you</li>
-              <li><span class="check">→</span> No call, no card</li>
-            </ul>
-            <div class="card-footer">
-              <span class="dfy-price">Free</span>
-              <span class="turnaround">Seconds</span>
-              <a href="/scan/" class="btn-primary">Run the Free Scan</a>
-            </div>
-          </div>
-
-          <div class="product-card">
-            <div class="card-header">
-              <span class="card-tag">ALL OFFERINGS</span>
-              <span class="card-id">→</span>
-            </div>
-            <h3>Diagnostics, 72-Hr Fix Sprints &amp; Full Builds</h3>
-            <p class="card-desc">Whether you want ready-to-paste code for your developer, a turnkey 72-hour schema &amp; GEO injection on your existing site, or a complete website build.</p>
-            <p class="card-best-for"><strong>Two tracks:</strong> self-serve &amp; 72-hour sprints (no call required), or custom platform builds.</p>
-            <ul class="deliverables">
-              <li><span class="check">→</span> 30-Page GEO + On-Page SEO Diagnostic &amp; Code Pack — $297</li>
-              <li><span class="check">→</span> 72-Hour Done-For-You GEO &amp; On-Page SEO Fix Sprint — $750</li>
-              <li><span class="check">→</span> Launch Website Build (3 Pages) — $497–$997</li>
-              <li><span class="check">→</span> Full Entity Platform Build (10 Pages) — $3,000</li>
-              <li><span class="check">→</span> Ongoing GEO &amp; SEO Monthly Retainer — $300/mo</li>
-              <li><span class="check">→</span> Indie Author Amazon Visibility Kit — $99</li>
-            </ul>
-            <div class="card-footer">
-              <a href="/kits" class="btn-secondary">Compare All Packages</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="package-guide">
-          <h3>Which option fits your situation?</h3>
-          <ul class="deliverables">
-            <li><span class="check">→</span> <span><strong>Free AI Visibility Scan ($0)</strong> if you want an instant check of your homepage's public signals.</span></li>
-            <li><span class="check">→</span> <span><strong>30-Page GEO + On-Page SEO Diagnostic ($297)</strong> if you have a web person and want a 30-page audit plus ready-to-paste JSON-LD, robots.txt, llms.txt, and optimized Title Tags, Meta Descriptions, H1s, and image alt text.</span></li>
-            <li><span class="check">→</span> <span><strong>72-Hour DFY GEO &amp; On-Page SEO Fix Sprint ($750)</strong> if you like your current website design and want our studio to engineer and install both the AI-readiness GEO stack and foundational On-Page SEO fixes this week.</span></li>
-            <li><span class="check">→</span> <span><strong>Launch Site ($497–$997) or Full Platform ($3,000)</strong> if you need a fast, modern, done-for-you website engineered with GEO from the ground up.</span></li>
-            <li><span class="check">→</span> <span><strong>Amazon Visibility Kit ($99)</strong> if you are an author optimizing KDP categories, keywords, and book descriptions.</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Process Section -->
-    <section class="process" id="process">
-      <div class="container">
-        <span class="section-label">THE PROCESS</span>
-        <h2>Built for busy owners and authors who hate sales calls.</h2>
-        <p class="section-sub narrow-sub">
-          The Free Scan, the $297 GEO Diagnostic, and the $750 72-Hour Fix Sprint require zero phone calls. Full custom website builds start with a focused 20-minute architecture review.
-        </p>
-        <div class="steps">
-          <div class="step">
-            <span class="step-num">01</span>
-            <h3>Audit the Signal Gap</h3>
-            <p>Run the free scan or order the 30-page GEO Diagnostic. Our crawler inspects up to 30 pages, scores ~35 technical signals per page, and ranks every fix by Impact vs. Effort.</p>
-            <div class="step-detail">AUTOMATED · NO CALL REQUIRED</div>
-          </div>
-          <div class="step-connector"></div>
-          <div class="step">
-            <span class="step-num">02</span>
-            <h3>Inject or Rebuild</h3>
-            <p>Keep your existing site and let us install your custom Organization/Service/Book JSON-LD, FAQ schema, and crawler rules in 72 hours—or commission a full custom website build.</p>
-            <div class="step-detail">72-HR SPRINT · OR FULL BUILD</div>
-          </div>
-          <div class="step-connector"></div>
-          <div class="step">
-            <span class="step-num">03</span>
-            <h3>Verify &amp; Monitor</h3>
-            <p>We re-run the diagnostic after deployment to verify your new technical readiness score (typically 90+/100) and optionally monitor your signals monthly.</p>
-            <div class="step-detail">BEFORE / AFTER VERIFICATION</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Methodology / Founder Section -->
-    <section class="methodology" id="founder">
-      <div class="container">
-        <span class="section-label">FOUNDER &amp; PRINCIPAL STRATEGIST</span>
-        <h2>Meet the Founder</h2>
-        <div class="about-layout">
-          <div class="about-image">
-            <img src="/Images/brian_founder_1080x1440.png" alt="Brian Plescher, Founder of Sonexial" width="1080" height="1440"
-              style="width:100%; border-radius:3px; border:1px solid var(--border);">
-          </div>
-          <div class="about-body">
-            <p class="methodology-copy">
-              <strong><a href="https://brianplescher.com">Brian Plescher</a> is the founder of Sonexial.</strong> Based in Grand Haven, Michigan, he combines enterprise operations leadership, AI model evaluation, and published authorship to help businesses and creators stay visible as search shifts from blue links to AI answers.
-            </p>
-            <p class="methodology-copy">
-              Before founding Sonexial, Brian led multi-shift operations and HR strategy inside a 1,200-person Amazon fulfillment center, managed large-scale retail operations, and worked as an AI evaluation and data analysis consultant training frontier language models.
-            </p>
-            <p class="methodology-copy">
-              <a href="/about" style="color:var(--accent);">Read more about Brian and the engineering behind Sonexial →</a>
-            </p>
-            <div class="methodology-credit">
-              <p>→ MS in Management, Strategy, and Leadership — Michigan State University</p>
-              <p>→ Executive Education in Accelerated Management — Yale School of Management</p>
-              <p>→ Former Amazon Operations &amp; HRBP Leader (Six Sigma Yellow Belt) · AI Evaluator · Published Author</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="faq" id="faq">
-      <div class="container">
-        <span class="section-label">FAQ</span>
-        <h2>Questions.</h2>
-        <div class="faq-list">
-          <div class="faq-item">
-            <button class="faq-q" type="button" aria-expanded="false">
-              What is GEO and why does my business or author website need it?
-              <span class="faq-arrow" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-a" hidden>
-              <p>Generative Engine Optimization (GEO) means structuring your website so AI-assisted search tools (ChatGPT Search, Perplexity, Claude, Google AI Overviews) and traditional crawlers can cleanly parse who you are, what services or books you offer, where you operate, and why you are credible. While no service can guarantee AI citations, missing entity schema and broken hierarchy make your site much harder for machines to verify.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button" aria-expanded="false">
-              Can you add GEO to my existing website without replacing my web designer?
-              <span class="faq-arrow" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-a" hidden>
-              <p>Yes. That is why we offer the $297 GEO Diagnostic (which gives your current web person ready-to-paste JSON-LD, robots.txt, and llms.txt files) and the $750 72-Hour Done-For-You Fix Sprint (where we inject the technical schema and semantic fixes directly into your WordPress, Squarespace, Wix, Shopify, Webflow, or custom site without altering your visual design).</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button" aria-expanded="false">
-              How is the $297 GEO Diagnostic different from a Semrush or agency SEO audit?
-              <span class="faq-arrow" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-a" hidden>
-              <p>Generic SEO audits dump 140 unranked warnings on your desk and leave you to write the code. Our $297 Diagnostic pairs a full On-Page SEO review (Title Tags, Meta Descriptions, single H1 hierarchy, image alt text, canonicals, and internal linking) with Generative Engine Optimization—ranking every issue in an Impact vs. Effort matrix and drafting ready-to-paste Organization/Service/Book JSON-LD, FAQ schema, robots.txt, and llms.txt.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button" aria-expanded="false">
-              Do I have to get on a sales call?
-              <span class="faq-arrow" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-a" hidden>
-              <p>Never for the Free Scan, the $297 GEO Diagnostic, the $99 Amazon Visibility Kit, or the $750 72-Hour GEO Fix Sprint. If you want a full custom website build ($997–$3,000), we can scope it entirely over email or schedule a focused 20-minute architecture call.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button" aria-expanded="false">
-              What if I buy the $297 Diagnostic and then decide I want you to implement it?
-              <span class="faq-arrow" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-a" hidden>
-              <p>We credit 100% of your $297 GEO Diagnostic fee toward our 72-Hour Done-For-You GEO Fix Sprint or any full website build within 14 days.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-      <div class="container">
-        <span class="section-label">CONTACT</span>
-        <h2>Your next client or reader is already asking AI who to choose.</h2>
-        <p class="section-sub narrow-sub">
-          Tell us what you need—whether it’s a 72-hour GEO fix on your current site, a full platform build, or a question about your diagnostic score.
-        </p>
-        <form class="contact-form" id="contact-form" name="homepage-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?success=true">
-          <input type="hidden" name="form-name" value="homepage-contact">
-          <p hidden>
-            <label>Don’t fill this out if you’re human: <input type="text" name="bot-field"></label>
-          </p>
-          <div class="form-two-col">
-            <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" required placeholder="Your name" autocomplete="name">
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required placeholder="your@email.com" autocomplete="email">
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="interest">I'm interested in</label>
-            <select id="interest" name="interest" required>
-              <option value="" disabled selected>Select your situation or service</option>
-              <option value="dfy-sprint">72-Hour Done-For-You GEO &amp; SEO Fix Sprint ($750 — Keep Existing Site)</option>
-              <option value="diagnostic">30-Page GEO + On-Page SEO Diagnostic ($297)</option>
-              <option value="smb-build">Business / Practice AI-Ready Website Build ($997–$3,000)</option>
-              <option value="starter">Author Starter Website ($497)</option>
-              <option value="platform">Author Platform — Multiple Books ($3,000)</option>
-              <option value="amazon-kit">Amazon Visibility Kit for Authors ($99)</option>
-              <option value="retainer">Ongoing GEO &amp; SEO Monthly Retainer ($300/mo)</option>
-              <option value="constellations">Sonexial Constellations — Essay / Contribution / Dialogue</option>
-              <option value="other">General / Agency Partnership Question</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="message">Website URL &amp; Goals</label>
-            <textarea id="message" name="message" required placeholder="Share your website URL and what you'd like to accomplish"></textarea>
-          </div>
-          <button type="submit" class="btn-primary btn-large">Send Message</button>
-        </form>
-      </div>
-    </section>
+    </div>
 
   </main>
 
@@ -501,11 +580,16 @@
     <div class="container">
       <div class="footer-inner">
         <div class="footer-brand">
-          <img src="/Images/sonexial_logo.png" alt="Sonexial Logo" class="logo-mark" width="194" height="48" style="height:48px;">
-          <div>
-            <span class="logo-name" style="font-size:0.8rem; letter-spacing:0.1em;">SONEXIAL</span>
-            <p class="footer-sub">Founded by <a href="https://brianplescher.com">Brian Plescher</a> · Grand Haven, MI</p>
-          </div>
+          <a href="/" class="home-logo-link" aria-label="Sonexial Home">
+            <svg class="brand-mark-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" stroke="#181c20" stroke-width="1.6"/>
+              <line x1="9.2" y1="8.5" x2="9.2" y2="15.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+              <line x1="12.2" y1="6.8" x2="12.2" y2="17.2" stroke="#181c20" stroke-width="1.7" stroke-linecap="round"/>
+              <line x1="15.2" y1="10" x2="15.2" y2="14" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark">Sonexial</span>
+          </a>
+          <p class="footer-sub">Founded by <a href="https://brianplescher.com">Brian Plescher</a> · Grand Haven, MI</p>
         </div>
         <div class="footer-badges">
           <span class="badge">✓ Zero-Call Diagnostics</span>
