@@ -47,9 +47,19 @@ http://sonexial.com/* https://sonexial.com/:splat 301!
 /diagnostic/start /diagnostic/start/ 301
 /diagnostic/start/ /diagnostic/start/index.html 200
 
-# Dual-mode SMB & Author Scanner clean URLs
+# Dual-mode Scanner & Dedicated Service clean URLs
 /scan /scan/index.html 200
 /scan/ /scan/index.html 200
+/diagnostic /diagnostic/index.html 200
+/diagnostic/ /diagnostic/index.html 200
+/fix-sprint /fix-sprint/index.html 200
+/fix-sprint/ /fix-sprint/index.html 200
+/launch-site /launch-site/index.html 200
+/launch-site/ /launch-site/index.html 200
+/entity-platform /entity-platform/index.html 200
+/entity-platform/ /entity-platform/index.html 200
+/retainer /retainer/index.html 200
+/retainer/ /retainer/index.html 200
 /research /research/index.html 200
 /research/ /research/index.html 200
 /audit /scan/ 301!

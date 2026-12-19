@@ -38,23 +38,19 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "West Michigan AI Search Readiness Index — Wave 1 (December 2026)",
-      "description": "An anonymized technical study of 112 West Michigan business and professional practice websites measuring publicly observable Generative Engine Optimization (GEO) signals.",
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
-      "author": {
-        "@type": "Person",
-        "name": "Brian L. Plescher",
-        "url": "https://brianplescher.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Sonexial",
-        "url": "https://sonexial.com",
-        "hasMap": "https://www.google.com/maps?cid=7013218938544860231"
-      },
-      "mainEntityOfPage": "https://sonexial.com/research/"
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://sonexial.com/research/#article",
+          "headline": "West Michigan AI Search Readiness Index — Wave 1 (December 2026)",
+          "description": "An anonymized technical study of 112 West Michigan business and professional practice websites measuring publicly observable Generative Engine Optimization (GEO) signals.",
+          "datePublished": "2026-12-07",
+          "dateModified": "2026-12-19",
+          "author": { "@id": "https://sonexial.com/#person" },
+          "publisher": { "@id": "https://sonexial.com/#organization" },
+          "mainEntityOfPage": "https://sonexial.com/research/"
+        }
+      ]
     }
     </script>
 
@@ -232,7 +228,11 @@
                 <p style="margin-bottom: 1.5rem;">
                     Free · No credit card · No sales call. Enter your domain (e.g., <code>yoursite.com</code>) to see your score out of 100 and the specific technical gaps AI search crawlers currently encounter.
                 </p>
-                <a href="/scan/" class="btn-primary">Run Free AI Search Scan →</a>
+                <div class="service-crosslinks">
+                    <a href="/scan/" class="btn-primary">Run Free AI Search Scan →</a>
+                    <a href="/diagnostic/" class="btn-secondary">$297 30-Page Diagnostic</a>
+                    <a href="/fix-sprint/" class="btn-ghost">72-Hr Fix Sprint ($750)</a>
+                </div>
             </div>
         </div>
     </section>
@@ -248,18 +248,21 @@
             <div class="footer-badges">
                 <span class="badge">✓ Zero-Call Diagnostics</span>
                 <span class="badge">✓ 72-Hr DFY Fix Sprints</span>
-                <span class="badge">✓ $297 Credit Toward Qualifying Upgrade Within 14 Days</span>
+                <span class="badge">✓ $297 Credit Toward 14-Day Upgrade</span>
             </div>
         </div>
         <div class="footer-bottom">
             <p>© 2026 Sonexial. All rights reserved.</p>
             <nav aria-label="Footer navigation">
                 <a href="/scan/">Free Scan</a>
-                <a href="/research/">Research</a>
+                <a href="/diagnostic/">$297 Diagnostic</a>
+                <a href="/fix-sprint/">72-Hr Fix Sprint</a>
                 <a href="/kits">Pricing</a>
+                <a href="/examples">Proof</a>
+                <a href="/research/">Research</a>
+                <a href="/about">About</a>
                 <a href="https://www.google.com/maps?cid=7013218938544860231" target="_blank" rel="noopener noreferrer">Google Business Profile</a>
                 <a href="https://www.linkedin.com/in/brianplescher" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://www.facebook.com/profile.php?id=100064212331497" target="_blank" rel="noopener noreferrer">Facebook</a>
             </nav>
         </div>
     </div>

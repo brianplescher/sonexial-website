@@ -25,36 +25,32 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Brian Plescher",
-      "jobTitle": "Founder & Principal Consultant",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Sonexial",
-        "url": "https://sonexial.com",
-        "hasMap": "https://www.google.com/maps?cid=7013218938544860231",
-        "sameAs": [
-          "https://www.google.com/maps?cid=7013218938544860231",
-          "https://www.linkedin.com/company/engineeredfordiscovery",
-          "https://www.facebook.com/profile.php?id=100064212331497",
-          "https://www.linkedin.com/in/brianplescher"
-        ]
-      },
-      "alumniOf": [
+      "@graph": [
         {
-          "@type": "CollegeOrUniversity",
-          "name": "Michigan State University"
+          "@type": "AboutPage",
+          "@id": "https://sonexial.com/about#webpage",
+          "url": "https://sonexial.com/about",
+          "name": "About Sonexial | GEO & AI-Ready Websites",
+          "isPartOf": { "@id": "https://sonexial.com/#website" },
+          "about": { "@id": "https://sonexial.com/#organization" },
+          "mainEntity": { "@id": "https://sonexial.com/#person" }
         },
         {
-          "@type": "CollegeOrUniversity",
-          "name": "Yale School of Management"
+          "@type": "Person",
+          "@id": "https://sonexial.com/#person",
+          "name": "Brian Plescher",
+          "jobTitle": "Founder & Principal Strategist",
+          "worksFor": { "@id": "https://sonexial.com/#organization" },
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Michigan State University" },
+            { "@type": "CollegeOrUniversity", "name": "Yale School of Management" }
+          ],
+          "url": "https://brianplescher.com",
+          "sameAs": [
+            "https://brianplescher.com",
+            "https://www.linkedin.com/in/brianplescher"
+          ]
         }
-      ],
-      "url": "https://sonexial.com/about",
-      "sameAs": [
-        "https://brianplescher.com",
-        "https://www.linkedin.com/in/brianplescher",
-        "https://www.facebook.com/profile.php?id=100064212331497"
       ]
     }
     </script>
@@ -128,7 +124,9 @@
 
                     <div style="margin-top: 1.75rem; display: flex; gap: 1rem; flex-wrap: wrap;">
                         <a href="/scan/" class="btn-primary">Run Free GEO Scan</a>
-                        <a href="/kits" class="btn-secondary">Compare Diagnostics &amp; Packages</a>
+                        <a href="/diagnostic/" class="btn-secondary">$297 Diagnostic</a>
+                        <a href="/fix-sprint/" class="btn-secondary">72-Hr Fix Sprint ($750)</a>
+                        <a href="/kits" class="btn-ghost">Compare All Packages</a>
                     </div>
                 </div>
             </div>
@@ -156,11 +154,13 @@
             <p>© 2026 Sonexial. All rights reserved.</p>
             <nav aria-label="Footer navigation">
                 <a href="/scan/">Free Scan</a>
+                <a href="/diagnostic/">$297 Diagnostic</a>
+                <a href="/fix-sprint/">72-Hr Fix Sprint</a>
                 <a href="/kits">Pricing</a>
+                <a href="/examples">Proof</a>
                 <a href="/research/">Research</a>
                 <a href="https://www.google.com/maps?cid=7013218938544860231" target="_blank" rel="noopener noreferrer">Google Business Profile</a>
                 <a href="https://www.linkedin.com/in/brianplescher" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://www.facebook.com/profile.php?id=100064212331497" target="_blank" rel="noopener noreferrer">Facebook</a>
             </nav>
         </div>
     </div>

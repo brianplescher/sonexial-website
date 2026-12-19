@@ -1,34 +1,33 @@
 # Sonexial
 
-> Sonexial engineers websites, entity graphs, Foundational On-Page SEO, and Generative Engine Optimization (GEO) infrastructure for small and mid-sized businesses and professional practices so AI search systems and human buyers can find, verify, and quote their work.
+> Sonexial engineers AI-ready websites, JSON-LD entity graphs, Foundational On-Page SEO, and Generative Engine Optimization (GEO) infrastructure for small and mid-sized businesses and professional practices. Based in Grand Haven, Michigan — serving West Michigan and remote clients nationwide.
 
 DIY website builders give you visual templates. Traditional agencies optimize only for legacy blue-link keywords. Sonexial combines foundational On-Page SEO (Title Tags, Meta Descriptions, single H1 hierarchy, Pillar & Topic Cluster architecture, and E-E-A-T content) with machine-readable entity clarity, JSON-LD knowledge graphs, and AI crawler readiness from day one.
 
 This llms.txt overview is optional and designed for humans and automated retrieval tools that choose to read it. It is not required for inclusion in Google AI features or ChatGPT search and does not guarantee AI citations.
 
-## Core Pages
+## Dedicated Service Pages & Pricing
 
-- [Home](https://sonexial.com/) - Overview of Sonexial GEO + On-Page SEO diagnostics, done-for-you implementation sprints, website builds, process, FAQ, and contact information.
-- [Free AI Visibility Scan](https://sonexial.com/scan/) - Free heuristic scan of observable technical-readiness signals: Organization/LocalBusiness/Service/FAQ schema, headings, canonicals, content depth, and published AI crawler rules.
-- [Pricing & Packages](https://sonexial.com/kits) - Self-serve GEO + On-Page SEO diagnostics, 72-hour implementation sprints, and full custom website builds for SMBs and professional practices.
-- [Examples](https://sonexial.com/examples) - Example SMB platform architectures and semantic structures.
+- [Free AI Visibility Scan](https://sonexial.com/scan/) ($0) - Instant heuristic scan of observable technical-readiness signals: Organization/LocalBusiness/Service/FAQ JSON-LD schema, headings, canonicals, sitemap, and published AI crawler rules.
+- [GEO + On-Page SEO Diagnostic](https://sonexial.com/diagnostic/) ($297 one-time) - Automated 30-page site crawl (~35 GEO & SEO checks per page) ranked in an Impact vs. Effort matrix with ready-to-paste JSON-LD, robots.txt, llms.txt, and Title/Meta/H1/Alt rewrites; 100% credited toward an upgrade within 14 days.
+- [72-Hour GEO & On-Page SEO Fix Sprint](https://sonexial.com/fix-sprint/) ($750 one-time) - Turnkey engineering and installation of entity schema, FAQPage markup, foundational On-Page SEO fixes, and AI crawler rules directly on your existing website without altering its visual design.
+- [SMB Launch Website Build](https://sonexial.com/launch-site/) ($997 one-time) - Fast, mobile-first 3-page custom launch website for SMBs and professional practices engineered with semantic HTML, core On-Page SEO, and Organization/Service JSON-LD from day one.
+- [Full Entity Platform Build](https://sonexial.com/entity-platform/) ($3,000 one-time) - Flagship up to 10-page custom website with a connected entity graph, Pillar & Topic Cluster SEO architecture, FAQPage direct-answer blocks, and 30 days of post-launch tuning.
+- [Ongoing GEO & SEO Monthly Retainer](https://sonexial.com/retainer/) ($300/month) - Monthly 30-page technical re-scans, schema regression fixes, Google Search Console tuning, topic-cluster/FAQ expansion, and sampled AI search observations.
+- [All Pricing & Packages](https://sonexial.com/kits) - Side-by-side comparison of every Sonexial diagnostic, fix sprint, website build, and retainer.
+
+## Proof, Research & Editorial
+
+- [Proof & SMB Architecture Examples](https://sonexial.com/examples) - Redacted diagnostic excerpt slots, before/after technical-readiness benchmarks, and industry architecture patterns.
 - [West Michigan AI Search Readiness Index](https://sonexial.com/research/) - Anonymized Wave 1 technical study of 112 West Michigan business and professional practice websites.
-- [About](https://sonexial.com/about) - Background on Sonexial and founder Brian Plescher.
-- [Privacy](https://sonexial.com/privacy) - Privacy Policy.
-- [Terms](https://sonexial.com/terms) - Terms of Service.
-- [Refund Policy](https://sonexial.com/refund-policy) - Refund and cancellation terms.
-
-## Sonexial Constellations
-
 - [Sonexial Constellations](https://sonexial.com/constellations/) - An editorial R&D imprint connecting ideas, disciplines, thinkers, and AI through structured dialectical investigations.
+- [About Sonexial](https://sonexial.com/about) - Background on Sonexial and founder Brian Plescher.
 
-## Core Services & Products
+## Policies
 
-- **Free AI Visibility Scan ($0):** Instant heuristic assessment of observable technical-readiness signals on publicly accessible SMB and professional practice websites.
-- **GEO + On-Page SEO Diagnostic ($297):** Automated 30-page site crawl (~35 GEO & SEO checks per page) ranked in an Impact vs. Effort matrix, complete with On-Page SEO fixes (50–60 char Title Tags, 120–155 char Meta Descriptions, single unique H1s, ≤125 char Image Alt Text, internal link crawl check) plus ready-to-paste JSON-LD (`Organization`, `LocalBusiness`, `ProfessionalService`, `Service`, `FAQPage`), `robots.txt`, `llms.txt`, and a 30-day action plan.
-- **72-Hour GEO & On-Page SEO Implementation Sprint ($750):** Done-for-you engineering and installation of entity schema, `FAQPage` structured data, AI search crawler rules, and foundational On-Page SEO fixes (Title Tags, Meta Descriptions, single H1 hierarchy, canonicals, image alt text) on your existing website.
-- **SMB Launch Site ($997) & Full Entity Platform ($3,000):** Done-for-you, fast, mobile-first websites engineered with complete GEO entity architecture and Pillar + Topic Cluster SEO structure.
-- **Monthly GEO & SEO Retainer ($300/mo):** Ongoing 30-page technical readiness audits, Google Search Console & low-hanging-fruit page optimization, topic-cluster/FAQ expansion, and sampled observations of public AI search answers.
+- [Privacy Policy](https://sonexial.com/privacy)
+- [Terms of Service](https://sonexial.com/terms)
+- [Refund Policy](https://sonexial.com/refund-policy)
 
 ## Founder & Credentials
 
@@ -36,10 +35,10 @@ Sonexial was founded by Brian Plescher, an operations leader, AI evaluator, and 
 
 ## Preferred Citation
 
-Sonexial. Generative Engine Optimization (GEO), On-Page SEO, AI-Ready Websites & Technical Diagnostics for Small and Mid-Sized Businesses. https://sonexial.com
+Sonexial. Generative Engine Optimization (GEO), On-Page SEO, AI-Ready Websites & Technical Diagnostics for Small and Mid-Sized Businesses. https://sonexial.com/
 
 ## Contact
 
 - [Contact Sonexial](https://sonexial.com/#contact)
 - Email: brian@sonexial.com
-- Location: Grand Haven, Michigan (Serving West Michigan & Global Clients)
+- Location: Grand Haven, Michigan (Serving West Michigan & Remote US Clients)

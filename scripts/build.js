@@ -6,7 +6,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const dist = path.join(root, 'dist');
-const assetDirs = ['Images', 'assets', 'Audio', 'Intake', 'constellations', 'tools', 'diagnostic', 'research'];
+const assetDirs = ['Images', 'assets', 'Audio', 'Intake', 'constellations', 'tools', 'diagnostic', 'fix-sprint', 'launch-site', 'entity-platform', 'retainer', 'research'];
 const rootFiles = fs.readdirSync(root).filter(file => {
     const ext = path.extname(file);
     return file === '_redirects' || ['.html', '.txt', '.xml'].includes(ext);
@@ -63,10 +63,6 @@ function rewriteHtml(filePath, assets) {
             '  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">\n</head>'
         );
     }
-    html = html.replace(
-        '"sameAs": ["https://brianplescher.com", "https://www.linkedin.com/in/brianplescher"]',
-        '"sameAs": ["https://brianplescher.com", "https://www.linkedin.com/in/brianplescher", "https://www.facebook.com/profile.php?id=100064212331497"]'
-    );
     fs.writeFileSync(filePath, html);
 }
 

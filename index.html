@@ -28,7 +28,7 @@
   <meta name="twitter:creator" content="@sonexial">
 
   <!-- Canonical -->
-  <link rel="canonical" href="https://sonexial.com">
+  <link rel="canonical" href="https://sonexial.com/">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="/Images/sonexial-brand-kit/favicons-and-icons/sonexial-favicon-32x32.png">
@@ -396,11 +396,11 @@
                 <div class="sub-price">$297 – $3,000</div>
                 <p style="font-size: 0.88rem;">Self-serve code packs, turnkey 72-hour schema &amp; GEO injection on your existing site, or complete custom SMB builds.</p>
                 <ul>
-                  <li>30-Page GEO + On-Page SEO Diagnostic — $297</li>
-                  <li>72-Hour DFY GEO &amp; SEO Fix Sprint — $750</li>
-                  <li>SMB Launch Website Build (3 Pages) — $997</li>
-                  <li>Full Entity Platform Build (10 Pages) — $3,000</li>
-                  <li>Ongoing GEO &amp; SEO Retainer — $300/mo</li>
+                  <li><a href="/diagnostic/" style="color: var(--accent); text-decoration: underline;">30-Page GEO + On-Page SEO Diagnostic</a> — $297</li>
+                  <li><a href="/fix-sprint/" style="color: var(--accent); text-decoration: underline;">72-Hour DFY GEO &amp; SEO Fix Sprint</a> — $750</li>
+                  <li><a href="/launch-site/" style="color: var(--accent); text-decoration: underline;">SMB Launch Website Build (3 Pages)</a> — $997</li>
+                  <li><a href="/entity-platform/" style="color: var(--accent); text-decoration: underline;">Full Entity Platform Build (10 Pages)</a> — $3,000</li>
+                  <li><a href="/retainer/" style="color: var(--accent); text-decoration: underline;">Ongoing GEO &amp; SEO Retainer</a> — $300/mo</li>
                 </ul>
                 <a href="/kits" class="btn-secondary">Compare All Packages →</a>
               </div>
@@ -409,11 +409,14 @@
             <div class="editorial-subcard" style="margin-top: 1.25rem;">
               <h3>Which option fits your situation?</h3>
               <ul>
-                <li><strong>Free AI Visibility Scan ($0)</strong> if you want an instant check of your homepage's public signals.</li>
-                <li><strong>30-Page GEO + On-Page SEO Diagnostic ($297)</strong> if you have a web person and want a 30-page audit plus ready-to-paste JSON-LD, robots.txt, llms.txt, and optimized Title Tags, Meta Descriptions, H1s, and image alt text.</li>
-                <li><strong>72-Hour DFY GEO &amp; On-Page SEO Fix Sprint ($750)</strong> if you like your current website design and want our studio to engineer and install both the AI-readiness GEO stack and foundational On-Page SEO fixes this week.</li>
-                <li><strong>SMB Launch Site ($997) or Full Entity Platform ($3,000)</strong> if you need a fast, modern, done-for-you website engineered with GEO from the ground up.</li>
+                <li><strong><a href="/scan/" style="color: var(--accent); text-decoration: underline;">Free AI Visibility Scan ($0)</a></strong> if you want an instant check of your homepage's public signals.</li>
+                <li><strong><a href="/diagnostic/" style="color: var(--accent); text-decoration: underline;">30-Page GEO + On-Page SEO Diagnostic ($297)</a></strong> if you have a web person and want a 30-page audit plus ready-to-paste JSON-LD, robots.txt, llms.txt, and optimized Title Tags, Meta Descriptions, H1s, and image alt text.</li>
+                <li><strong><a href="/fix-sprint/" style="color: var(--accent); text-decoration: underline;">72-Hour DFY GEO &amp; On-Page SEO Fix Sprint ($750)</a></strong> if you like your current website design and want our studio to engineer and install both the AI-readiness GEO stack and foundational On-Page SEO fixes this week.</li>
+                <li><strong><a href="/launch-site/" style="color: var(--accent); text-decoration: underline;">SMB Launch Site ($997)</a> or <a href="/entity-platform/" style="color: var(--accent); text-decoration: underline;">Full Entity Platform ($3,000)</a></strong> if you need a fast, modern, done-for-you website engineered with GEO from the ground up.</li>
               </ul>
+              <p style="font-size: 0.86rem; margin-top: 0.85rem; margin-bottom: 0; color: var(--text-2);">
+                Based in Grand Haven, MI — serving West Michigan small and mid-sized businesses and remote clients nationwide. <a href="/examples" style="color: var(--accent); text-decoration: underline;">View Proof &amp; Sample Architecture →</a>
+              </p>
             </div>
           </section>
 
@@ -590,7 +593,10 @@
         <p>© 2026 Sonexial. All rights reserved.</p>
         <nav aria-label="Footer navigation">
           <a href="/scan/">Free AI Visibility Scan</a>
+          <a href="/diagnostic/">$297 Diagnostic</a>
+          <a href="/fix-sprint/">72-Hr Fix Sprint</a>
           <a href="/kits">Pricing</a>
+          <a href="/examples">Proof</a>
           <a href="/research/">West Michigan Research</a>
           <a href="/constellations/">Sonexial Constellations</a>
           <a href="/about">About</a>
@@ -625,9 +631,9 @@
     "@graph": [
       {
         "@type": ["Organization", "ProfessionalService"],
-        "@id": "https://sonexial.com#organization",
+        "@id": "https://sonexial.com/#organization",
         "name": "Sonexial",
-        "url": "https://sonexial.com",
+        "url": "https://sonexial.com/",
         "logo": {"@type": "ImageObject", "url": "https://sonexial.com/Images/sonexial_logo.png"},
         "image": "https://sonexial.com/Images/sonexial-brand-kit/social-and-og/sonexial-og-image-iceblue-1200x630.png",
         "description": "Sonexial engineers AI-ready websites, JSON-LD entity graphs, and Generative Engine Optimization (GEO) diagnostics for small and mid-sized businesses and professional practices.",
@@ -639,6 +645,8 @@
           "addressCountry": "US"
         },
         "areaServed": [
+          {"@type": "City", "name": "Grand Haven", "addressRegion": "MI"},
+          {"@type": "AdministrativeArea", "name": "West Michigan"},
           {"@type": "State", "name": "Michigan"},
           {"@type": "Country", "name": "United States"}
         ],
@@ -649,31 +657,22 @@
           "areaServed": "US",
           "availableLanguage": "English"
         },
-        "founder": {"@id": "https://sonexial.com#person"},
-        "serviceType": [
-          "Generative Engine Optimization (GEO)",
-          "Technical SEO & AI Search Diagnostics",
-          "JSON-LD Entity Graph Architecture",
-          "SMB & Professional Practice Website Development"
-        ],
+        "founder": {"@id": "https://sonexial.com/#person"},
         "hasMap": "https://www.google.com/maps?cid=7013218938544860231",
         "sameAs": [
-          "https://www.google.com/maps?cid=7013218938544860231",
-          "https://www.linkedin.com/company/engineeredfordiscovery",
-          "https://www.linkedin.com/in/brianplescher",
-          "https://www.facebook.com/profile.php?id=100064212331497"
+          "https://www.google.com/maps?cid=7013218938544860231"
         ],
         "hasOfferCatalog": {
-          "@id": "https://sonexial.com#offer-catalog"
+          "@id": "https://sonexial.com/#offer-catalog"
         }
       },
       {
         "@type": "Person",
-        "@id": "https://sonexial.com#person",
+        "@id": "https://sonexial.com/#person",
         "name": "Brian Plescher",
         "jobTitle": "Founder & Principal Strategist",
         "url": "https://brianplescher.com",
-        "worksFor": {"@id": "https://sonexial.com#organization"},
+        "worksFor": {"@id": "https://sonexial.com/#organization"},
         "alumniOf": [
           {"@type": "EducationalOrganization", "name": "Michigan State University", "description": "MS in Management, Strategy, and Leadership"},
           {"@type": "EducationalOrganization", "name": "Yale School of Management", "description": "Executive Education in Accelerated Management"}
@@ -683,34 +682,34 @@
       },
       {
         "@type": "WebSite",
-        "@id": "https://sonexial.com#website",
-        "url": "https://sonexial.com",
+        "@id": "https://sonexial.com/#website",
+        "url": "https://sonexial.com/",
         "name": "Sonexial",
         "description": "Generative Engine Optimization (GEO) & AI-Ready Websites for Small and Mid-Sized Businesses.",
-        "publisher": {"@id": "https://sonexial.com#organization"},
+        "publisher": {"@id": "https://sonexial.com/#organization"},
         "inLanguage": "en-US"
       },
       {
         "@type": "WebPage",
-        "@id": "https://sonexial.com#webpage",
-        "url": "https://sonexial.com",
+        "@id": "https://sonexial.com/#webpage",
+        "url": "https://sonexial.com/",
         "name": "Sonexial | GEO, On-Page SEO & AI-Ready Websites",
-        "isPartOf": {"@id": "https://sonexial.com#website"},
-        "about": {"@id": "https://sonexial.com#organization"},
+        "isPartOf": {"@id": "https://sonexial.com/#website"},
+        "about": {"@id": "https://sonexial.com/#organization"},
         "primaryImageOfPage": {"@type": "ImageObject", "url": "https://sonexial.com/Images/sonexial-brand-kit/social-and-og/sonexial-og-image-iceblue-1200x630.png"},
         "inLanguage": "en-US"
       },
       {
         "@type": "FAQPage",
-        "@id": "https://sonexial.com#faq",
-        "isPartOf": {"@id": "https://sonexial.com#webpage"},
+        "@id": "https://sonexial.com/#faq",
+        "isPartOf": {"@id": "https://sonexial.com/#webpage"},
         "mainEntity": [
           {
             "@type": "Question",
             "name": "What is GEO and why does my business website need it?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Generative Engine Optimization (GEO) means structuring your website so AI-assisted search tools (ChatGPT Search, Perplexity, Claude, Google AI Overviews) and traditional crawlers can cleanly parse who you are, what services you offer, where you operate, and why you are credible."
+              "text": "Generative Engine Optimization (GEO) means structuring your website so AI-assisted search tools (ChatGPT Search, Perplexity, Claude, Google AI Overviews) and traditional crawlers can cleanly parse who you are, what services you offer, where you operate, and why you are credible. While no service can guarantee AI citations, missing entity schema and broken hierarchy make your site much harder for machines to verify."
             }
           },
           {
@@ -718,7 +717,7 @@
             "name": "Can you add GEO to my existing website without replacing my web designer?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Our $297 GEO + On-Page SEO Diagnostic provides ready-to-paste JSON-LD, robots.txt, and llms.txt files for your web team, or our $750 72-Hour Done-For-You Fix Sprint injects the technical schema and semantic On-Page SEO fixes directly into your existing WordPress, Squarespace, Wix, Shopify, Webflow, or custom site."
+              "text": "Yes. That is why we offer the $297 GEO Diagnostic (which gives your current web person ready-to-paste JSON-LD, robots.txt, and llms.txt files) and the $750 72-Hour Done-For-You Fix Sprint (where we inject the technical schema and semantic fixes directly into your WordPress, Squarespace, Wix, Shopify, Webflow, or custom site without altering your visual design)."
             }
           },
           {
@@ -726,7 +725,7 @@
             "name": "How is the $297 GEO Diagnostic different from a Semrush or agency SEO audit?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our $297 Diagnostic pairs a full On-Page SEO review (Title Tags, Meta Descriptions, single H1 hierarchy, image alt text, canonicals, and internal linking) with Generative Engine Optimization—ranking every issue in an Impact vs. Effort matrix and drafting ready-to-paste Organization, LocalBusiness, and Service JSON-LD, FAQ schema, robots.txt, and llms.txt."
+              "text": "Generic SEO audits dump 140 unranked warnings on your desk and leave you to write the code. Our $297 Diagnostic pairs a full On-Page SEO review (Title Tags, Meta Descriptions, single H1 hierarchy, image alt text, canonicals, and internal linking) with Generative Engine Optimization—ranking every issue in an Impact vs. Effort matrix and drafting ready-to-paste Organization, LocalBusiness, and Service JSON-LD, FAQ schema, robots.txt, and llms.txt."
             }
           },
           {
@@ -734,56 +733,81 @@
             "name": "Do I have to get on a sales call?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Never for the Free Scan, the $297 GEO Diagnostic, or the $750 72-Hour GEO Fix Sprint."
+              "text": "Never for the Free Scan, the $297 GEO Diagnostic, or the $750 72-Hour GEO Fix Sprint. If you want a full custom website build ($997–$3,000), we can scope it entirely over email or schedule a focused 20-minute architecture call."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I buy the $297 Diagnostic and then decide I want you to implement it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We credit 100% of your $297 GEO Diagnostic fee toward our 72-Hour Done-For-You GEO Fix Sprint or any full website build within 14 days."
             }
           }
         ]
       },
       {
         "@type": "OfferCatalog",
-        "@id": "https://sonexial.com#offer-catalog",
+        "@id": "https://sonexial.com/#offer-catalog",
         "name": "Sonexial GEO Diagnostics, Fix Sprints & Website Packages",
         "itemListElement": [
           {
             "@type": "Offer",
             "name": "Free AI Visibility Scan",
+            "url": "https://sonexial.com/scan/",
             "price": "0",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "description": "Free automated AI visibility scan for SMB and professional practice websites."
           },
           {
             "@type": "Offer",
             "name": "GEO + On-Page SEO Diagnostic (30-Page Audit + Ready-to-Paste Code Pack)",
+            "url": "https://sonexial.com/diagnostic/",
             "price": "297",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "description": "30-page GEO + On-Page SEO crawl, Impact vs. Effort matrix, optimized Title/Meta/H1/Alt tags, and ready-to-paste JSON-LD, robots.txt, and llms.txt."
           },
           {
             "@type": "Offer",
             "name": "72-Hour Done-For-You GEO & On-Page SEO Fix Sprint",
+            "url": "https://sonexial.com/fix-sprint/",
             "price": "750",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "description": "Done-for-you engineering and installation of JSON-LD entity schema, FAQPage markup, foundational On-Page SEO (Title, Meta Description, single H1, canonicals, alt text), and AI crawler directives on your existing website."
           },
           {
             "@type": "Offer",
             "name": "SMB Launch Website Build",
+            "url": "https://sonexial.com/launch-site/",
             "price": "997",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "description": "Three-page custom launch website for SMBs and professional practices with core SEO, semantic HTML, and GEO entity schema."
           },
           {
             "@type": "Offer",
             "name": "Full Entity Platform Build",
+            "url": "https://sonexial.com/entity-platform/",
             "price": "3000",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "description": "Ten-page custom website with full entity graph, Pillar & Topic Cluster SEO architecture, FAQ architecture, and 30 days of post-launch tuning."
           },
           {
             "@type": "Offer",
             "name": "Ongoing GEO & SEO Retainer",
-            "price": "300",
-            "priceCurrency": "USD",
+            "url": "https://sonexial.com/retainer/",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "300",
+              "priceCurrency": "USD",
+              "unitCode": "MON",
+              "billingIncrement": 1
+            },
             "description": "Monthly GEO + On-Page SEO checks, Google Search Console tuning, topic-cluster/FAQ expansion, and sampled AI search observations ($300/month)."
           }
         ]

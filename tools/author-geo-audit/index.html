@@ -45,25 +45,65 @@
         gtag('config', 'G-PNZ96JWY7X');
     </script>
 
-    <!-- Schema.org WebApplication Structured Data -->
+    <!-- Unified Schema.org @graph Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "Free AI Visibility & GEO Readiness Scan",
-      "applicationCategory": "BusinessApplication",
-      "description": "Free technical GEO readiness scanner for small and mid-sized business and professional practice websites.",
-      "url": "https://sonexial.com/scan/",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sonexial.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Free AI Visibility & SEO Scan", "item": "https://sonexial.com/scan/"}
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://sonexial.com/scan/#app",
+          "name": "Free AI Visibility & GEO Readiness Scan",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "description": "Free technical GEO readiness scanner for small and mid-sized business and professional practice websites.",
+          "url": "https://sonexial.com/scan/",
+          "provider": { "@id": "https://sonexial.com/#organization" },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://sonexial.com/scan/",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sonexial.com/scan/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How does accurate JSON-LD schema help my business website?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Accurate Schema.org structured data (such as Organization, LocalBusiness, ProfessionalService, Service, and FAQPage) helps AI search systems and crawlers interpret your identity, services, credentials, and FAQs without guesswork."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is llms.txt, and is it required?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An /llms.txt file is an optional proposed text overview for compatible retrieval tools. Major AI search products have not established it as a requirement for citation or discovery—clear on-page content, JSON-LD schema, and crawl access matter most."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if my site is blocking AI crawlers in robots.txt?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Check access for search crawlers such as OAI-SearchBot, Claude-SearchBot, PerplexityBot, and Googlebot. Training crawler policies (for example GPTBot or ClaudeBot) are separate choices and are not scored as search visibility failures."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sonexial.com/"},
+            {"@type": "ListItem", "position": 2, "name": "Free AI Visibility & SEO Scan", "item": "https://sonexial.com/scan/"}
+          ]
+        }
       ]
     }
     </script>
@@ -338,10 +378,13 @@
                             We engineer websites and JSON-LD entity graphs for small and mid-sized businesses and professional practices—either injected into your existing website in 72 hours or built from the ground up.
                         </p>
                         <ul class="deliverables" style="margin-top: 1.5rem;" aria-label="Available services">
-                            <li><span class="check" aria-hidden="true">→</span> <strong>30-Page GEO + On-Page SEO Diagnostic ($297)</strong>: 30-page crawl, Impact vs. Effort priority matrix, optimized Title/Meta/H1/Alt tags, Google Business Profile copy + Review QR pack, and ready-to-paste JSON-LD, robots.txt &amp; llms.txt.</li>
-                            <li><span class="check" aria-hidden="true">→</span> <strong>72-Hour Done-For-You GEO &amp; On-Page SEO Fix Sprint ($750)</strong>: Keep your existing website design—our studio engineers and installs your complete entity schema, On-Page SEO fixes, and AI crawler stack in 72 hours.</li>
-                            <li><span class="check" aria-hidden="true">→</span> <strong>SMB Launch Site ($997) &amp; Full Entity Platform ($3,000)</strong>: Fast, mobile-first custom websites engineered with complete GEO architecture.</li>
+                            <li><span class="check" aria-hidden="true">→</span> <strong><a href="/diagnostic/" style="color: var(--accent); text-decoration: underline;">30-Page GEO + On-Page SEO Diagnostic ($297)</a></strong>: 30-page crawl, Impact vs. Effort priority matrix, optimized Title/Meta/H1/Alt tags, and ready-to-paste JSON-LD, robots.txt &amp; llms.txt.</li>
+                            <li><span class="check" aria-hidden="true">→</span> <strong><a href="/fix-sprint/" style="color: var(--accent); text-decoration: underline;">72-Hour Done-For-You GEO &amp; On-Page SEO Fix Sprint ($750)</a></strong>: Keep your existing website design—our studio engineers and installs your complete entity schema, On-Page SEO fixes, and AI crawler stack in 72 hours.</li>
+                            <li><span class="check" aria-hidden="true">→</span> <strong><a href="/launch-site/" style="color: var(--accent); text-decoration: underline;">SMB Launch Site ($997)</a> &amp; <a href="/entity-platform/" style="color: var(--accent); text-decoration: underline;">Full Entity Platform ($3,000)</a></strong>: Fast, mobile-first custom websites engineered with complete GEO architecture.</li>
                         </ul>
+                        <p style="font-size: 0.86rem; color: var(--text-2); margin-top: 1rem; margin-bottom: 0;">
+                            Based in Grand Haven, MI — serving West Michigan small and mid-sized businesses and remote clients nationwide.
+                        </p>
                     </div>
                     <div class="dfy-action">
                         <span class="dfy-price" style="font-size: 1.8rem;">Ready?</span>
@@ -403,11 +446,15 @@
                 <p>&copy; 2026 Sonexial. All rights reserved.</p>
                 <nav aria-label="Footer navigation">
                     <a href="/scan/">Free Scan</a>
-                    <a href="/research/">Research</a>
+                    <a href="/diagnostic/">$297 Diagnostic</a>
+                    <a href="/fix-sprint/">72-Hr Fix Sprint</a>
                     <a href="/kits">Pricing</a>
+                    <a href="/examples">Proof</a>
+                    <a href="/research/">Research</a>
                     <a href="/about">About</a>
                     <a href="/privacy">Privacy</a>
                     <a href="/terms">Terms</a>
+                    <a href="/refund-policy">Refund Policy</a>
                     <a href="https://www.google.com/maps?cid=7013218938544860231" target="_blank" rel="noopener noreferrer">Google Business Profile</a>
                 </nav>
             </div>
